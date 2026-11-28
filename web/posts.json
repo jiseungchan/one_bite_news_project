@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-11-29-bionic-hand-that-can-feel-utah-trial.md",
+      "title": "느끼는 의수가 집으로 왔다 — 신경에 직접 연결한 생체공학 손, 첫 재택 사용자가 나왔다",
+      "category": "AI",
+      "date": "2026-11-29",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
+      "description": "유타대 임상시험에서 팔 신경에 전극을 심어 '압력을 느끼는' 실험용 의수가 처음으로 연구실 밖, 사용자의 집에서 쓰이고 있다. 아홉 번째 이식자 아비 데이비드슨은 이 손으로 포도와 달걀을 집는다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_ProsetheticHand_Lede_cb1337.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-11-29-bionic-hand-that-can-feel-utah-trial.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-11-29-donghae-gs-gw-ai-datacenter-groundbreaking.md",
+      "title": "첫 GW급 AI 데이터센터, 동해에서 첫 삽 — GS 2.4GW 계획 중 1단계 1.2GW, 2029년 가동 목표",
+      "category": "AI",
+      "date": "2026-11-29",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=217901",
+      "description": "정부 3대 메가프로젝트 가운데 AI 데이터센터 분야의 첫 기가와트(GW)급 시설이 강원도 동해에서 착공했다. GS가 발표한 2.4GW 계획 중 1단계 1.2GW로, 2028년부터 순차 완공해 2029년 가동이 목표다.",
+      "image": "https://cdn.aitimes.com/news/photo/202611/217901_222299_569.jpg",
+      "imageFallback": "images/cards/2026-11-29-donghae-gs-gw-ai-datacenter-groundbreaking.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-11-29-sk-hynix-doubles-daily-buyback.md",
+      "title": "SK하이닉스, 하루 자사주 매수 35만→70만주로 두 배 — 고점 대비 62.84% 빠진 주가 방어전",
+      "category": "경제·주식",
+      "date": "2026-11-29",
+      "source": "한국경제",
+      "sourceUrl": "https://www.hankyung.com/article/2026112861537",
+      "description": "SK하이닉스가 30일 자사주 70만주 매수를 신고해 하루 주문량을 두 배로 늘렸다. 27일 종가 111만원은 6월 장중 고점 298만7000원보다 62.84% 낮다. 증권가는 '업황이 꺾여도 지나치게 싸다'고 본다.",
+      "image": "https://img.hankyung.com/photo/202611/01.46565608.1.jpg",
+      "imageFallback": "images/cards/2026-11-29-sk-hynix-doubles-daily-buyback.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-11-29-semiconductor-crash-theory-factcheck.md",
+      "title": "'4만전자' 반도체 폭락론, 무엇이 맞고 무엇이 틀렸나 — 주간경향 팩트체크",
+      "category": "경제·주식",
+      "date": "2026-11-29",
+      "source": "주간경향",
+      "sourceUrl": "https://weekly.khan.co.kr/article/202611281549001/",
+      "description": "'삼성전자 7만원'을 전망했던 이주완 애널리스트가 다시 폭락론을 꺼냈다. 주간경향은 주가 급락 경고는 적중했지만 메모리 가격 하락 시점 예측은 빗나갔고, '4만원'은 미국 D램 담합 소송 비용을 가정한 숫자라고 짚었다.",
+      "image": "https://img.khan.co.kr/weekly/2026/11/28/news-p.v1.20261128.5be0dc0e2c594f11b5d1ebc9ef017b24_P1.jpg",
+      "imageFallback": "images/cards/2026-11-29-semiconductor-crash-theory-factcheck.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-11-28-ustr-section-301-korea-semiconductor-tariff.md",
       "title": "미국 USTR, 'K반도체 벨트'까지 문서에 적었다 — 301조 조사 결과, 협의 불발 시 관세 최대 25%",
       "category": "경제·주식",

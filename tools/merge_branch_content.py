@@ -23,11 +23,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT_PREFIXES = (
-    "_posts/", "web/posts/", "web/market/notes/", "web/images/cards/", "web/stock-briefs/",
+    "_posts/", "web/posts/", "web/market/notes/", "web/images/cards/", "web/cardnews/", "web/stock-briefs/",
     "stock-service/_stock-news/", "_cards/",
 )
 # 세션 중간 산출물·잠금 파일: 가져오지도 않고 '코드 변경'으로 치지도 않는다
-IGNORE_PREFIXES = ("_pipeline/", "stock-service/_pipeline/", ".claude/scheduled_tasks.lock")
+IGNORE_PREFIXES = ("_pipeline/", "stock-service/_pipeline/", ".claude/scheduled_tasks.lock",
+                   "web/cardnews.json")  # 목록은 병합 후 tools/cardnews.py index 로 다시 만든다
 INDEXES = {"web/posts.json": ("posts", "filename"), "web/stock-briefs.json": ("briefs", "filename")}
 
 

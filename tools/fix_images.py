@@ -46,7 +46,7 @@ def fetch(url: str, timeout: int = 12, referer: str | None = None, max_bytes: in
     headers = {"User-Agent": UA, "Accept-Language": "ko,en;q=0.8"}
     if referer:
         headers["Referer"] = referer
-    req = urllib.request.Request(url, headers=headers)
+    req = urllib.request.Request(urllib.parse.quote(url, safe=":/?&=#%+~@!$,;'()*[]"), headers=headers)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.status, r.headers.get("Content-Type", ""), r.read(max_bytes), r.geturl()
 

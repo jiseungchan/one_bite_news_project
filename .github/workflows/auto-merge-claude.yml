@@ -58,6 +58,15 @@ jobs:
             echo "새 글 없음"
           fi
 
+      - name: 카드뉴스 원문 검증·목록 갱신
+        if: steps.targets.outputs.refs != ''
+        run: |
+          DAYS=$(git status --porcelain --untracked-files=all -- web/cardnews | awk '{print $2}' | xargs -r -n1 basename | sed 's/\.json$//')
+          if [ -n "$DAYS" ]; then
+            python tools/cardnews.py gate $DAYS | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+          python tools/cardnews.py index
+
       - name: 새 글 카드 사진 정리 (원문 사진 → 없으면 내용 기반 카드)
         if: steps.targets.outputs.refs != ''
         run: python tools/fix_images.py
@@ -68,7 +77,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add _posts web/posts web/posts.json web/images web/market/notes web/stock-briefs web/stock-briefs.json stock-service/_stock-news _cards 2>/dev/null || true
+          for P in _posts web/posts web/posts.json web/images web/cardnews web/cardnews.json web/market/notes web/stock-briefs web/stock-briefs.json stock-service/_stock-news _cards; do
+            if [ -e "$P" ]; then git add -A -- "$P"; fi
+          done
           if git diff --staged --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else

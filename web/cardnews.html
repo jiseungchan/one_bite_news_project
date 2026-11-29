@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 활용 카드뉴스 — 병규의 한입뉴스</title>
+  <meta name="description" content="지피터스·긱뉴스·요즘IT·AI4PKM의 실제 AI 적용 후기와 빠른 소식을 매일 6장의 카드로. 원문 대조 검토 후 발행.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;800&family=Inter:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://jiseungchan.github.io/one_bite_news_project/cardnews.html">
+  <style>
+    .cn-bar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 0 0 20px; }
+    .cn-bar select { font: inherit; padding: 6px 10px; border: 1px solid #D1D5DB; border-radius: 6px; background: #fff; }
+    .cn-meta { color: var(--color-text-meta); font-size: 14px; }
+    .cn-legend { display: flex; gap: 14px; font-size: 13px; color: var(--color-text-meta); margin-left: auto; }
+    .cn-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+    .cn-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+    .cn-card { perspective: 1400px; aspect-ratio: 1 / 1; cursor: pointer; outline: none; }
+    .cn-inner { position: relative; width: 100%; height: 100%; transition: transform .5s; transform-style: preserve-3d; }
+    .cn-card.flip .cn-inner { transform: rotateY(180deg); }
+    .cn-face { position: absolute; inset: 0; backface-visibility: hidden; border-radius: 14px; padding: 22px;
+               display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 2px 10px rgba(17,24,39,.08); }
+    .cn-front { color: #fff; }
+    .cn-front.k-review { background: linear-gradient(150deg, #4C1D95, #7C3AED); }
+    .cn-front.k-quick { background: linear-gradient(150deg, #0C4A6E, #0284C7); }
+    .cn-top { display: flex; justify-content: space-between; align-items: center; font-size: 13px; }
+    .cn-badge { background: rgba(255,255,255,.2); padding: 4px 10px; border-radius: 999px; font-weight: 700; }
+    .cn-no { opacity: .75; font-family: Inter, sans-serif; font-weight: 700; }
+    .cn-hook { font-size: 25px; line-height: 1.35; font-weight: 800; margin: auto 0 14px; letter-spacing: -.01em; }
+    .cn-title { font-size: 13px; opacity: .85; line-height: 1.5; margin: 0 0 12px; }
+    .cn-tools { display: flex; flex-wrap: wrap; gap: 6px; }
+    .cn-tools span { font-size: 12px; background: rgba(255,255,255,.16); padding: 3px 8px; border-radius: 6px; }
+    .cn-hint { font-size: 12px; opacity: .7; margin-top: 12px; }
+    .cn-back { background: #fff; transform: rotateY(180deg); color: var(--color-text-body); font-size: 14px; line-height: 1.6; overflow-y: auto; }
+    .cn-back h4 { margin: 10px 0 2px; font-size: 13px; color: var(--color-text-meta); }
+    .cn-back h4:first-child { margin-top: 0; }
+    .cn-back p { margin: 0; }
+    .cn-back ol { margin: 0; padding-left: 18px; }
+    .cn-back .cn-result { background: #F5F3FF; border-radius: 8px; padding: 8px 10px; margin-top: 4px; }
+    .cn-back.k-quick .cn-result { background: #F0F9FF; }
+    .cn-back a { color: var(--color-accent); font-weight: 600; }
+    .cn-empty { padding: 40px 0; color: var(--color-text-meta); }
+    @media (max-width: 640px) {
+      .cn-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding-bottom: 8px; }
+      .cn-card { flex: 0 0 86%; scroll-snap-align: center; }
+      .cn-hook { font-size: 23px; }
+      .cn-legend { margin-left: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { .cn-inner { transition: none; } }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-nav">본문으로 바로가기</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">한입뉴스</a>
+      <nav aria-label="사이트 네비게이션">
+        <ul class="site-nav">
+          <li><a href="index.html">전체</a></li>
+          <li><a href="cardnews.html" class="active">AI 활용 카드뉴스</a></li>
+          <li><a href="market.html">시장 지표</a></li>
+          <li><a href="stock.html">주식 브리핑</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="stock-hero">
+    <div class="container">
+      <div class="stock-hero-badge">매일 아침 · 원문 대조 검토 후 발행</div>
+      <h1 class="stock-hero-title">AI 활용 카드뉴스</h1>
+      <p class="stock-hero-desc">사람들이 새 AI 기술을 실제로 어떻게 적용했는지 — 적용 후기 4장 + 빠른 소식 2장</p>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <section class="main-section">
+      <div class="container">
+        <div class="cn-bar">
+          <label for="cn-day" class="cn-meta">날짜</label>
+          <select id="cn-day" aria-label="카드뉴스 날짜 선택"></select>
+          <span class="cn-meta" id="cn-meta"></span>
+          <span class="cn-legend"><span><i style="background:#7C3AED"></i>적용 후기</span><span><i style="background:#0284C7"></i>빠른 소식</span></span>
+        </div>
+        <div class="cn-grid" id="cn-grid"><p class="cn-empty">불러오는 중…</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-copy">출처: 지피터스, 긱뉴스, 요즘IT, AI4PKM, AI 일잘러, 클리앙 사용기, 디시 '특이점이 온다' 등. 카드는 원문을 열어 내용·수치를 대조한 뒤 발행합니다. 카드를 누르면 뒷면이 보입니다.</p>
+    </div>
+  </footer>
+
+  <script>
+    const esc = (s) => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+    const grid = document.getElementById('cn-grid');
+    const sel = document.getElementById('cn-day');
+
+    function render(day, data) {
+      const cards = data.cards || [];
+      document.getElementById('cn-meta').textContent =
+        `${cards.length}장 · ${data.reviewed ? '원문 대조 검토 ' + data.reviewed : '검토 표시 없음'}`;
+      if (!cards.length) { grid.innerHTML = '<p class="cn-empty">이날은 카드가 없어요.</p>'; return; }
+      grid.innerHTML = cards.map((c, i) => {
+        const k = c.kind === '빠른소식' ? 'k-quick' : 'k-review';
+        const how = (c.how || []).map(h => `<li>${esc(h)}</li>`).join('');
+        const tools = (c.tools || []).map(t => `<span>${esc(t)}</span>`).join('');
+        return `<div class="cn-card" tabindex="0" role="button" aria-label="${esc(c.hook)} — 눌러서 자세히 보기">
+          <div class="cn-inner">
+            <div class="cn-face cn-front ${k}">
+              <div class="cn-top"><span class="cn-badge">${esc(c.kind === '빠른소식' ? '빠른 소식' : '적용 후기')} · ${esc(c.source)}</span><span class="cn-no">${String(i + 1).padStart(2, '0')}/${String(cards.length).padStart(2, '0')}</span></div>
+              <div class="cn-hook">${esc(c.hook)}</div>
+              <p class="cn-title">${esc(c.title)}</p>
+              <div class="cn-tools">${tools}</div>
+              <div class="cn-hint">눌러서 자세히 보기 ↻</div>
+            </div>
+            <div class="cn-face cn-back ${k}">
+              <h4>무엇을</h4><p>${esc(c.what)}</p>
+              <h4>어떻게</h4><ol>${how}</ol>
+              <h4>결과</h4><p class="cn-result">${esc(c.result)}</p>
+              <h4>나도 해볼 점</h4><p>${esc(c.tryit)}</p>
+              <p style="margin-top:12px"><a href="${esc(c.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">원문 보기 · ${esc(c.source)} →</a></p>
+            </div>
+          </div></div>`;
+      }).join('');
+      grid.querySelectorAll('.cn-card').forEach(el => {
+        const toggle = () => el.classList.toggle('flip');
+        el.addEventListener('click', toggle);
+        el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
+      });
+    }
+
+    function load(day) {
+      fetch(`cardnews/${day}.json`, {cache: 'no-store'}).then(r => r.json()).then(d => render(day, d))
+        .catch(() => { grid.innerHTML = '<p class="cn-empty">카드뉴스를 불러올 수 없어요.</p>'; });
+      try { history.replaceState(null, '', `?day=${day}`); } catch (e) {}
+    }
+
+    fetch('cardnews.json', {cache: 'no-store'}).then(r => r.json()).then(idx => {
+      const days = idx.days || [];
+      if (!days.length) { grid.innerHTML = '<p class="cn-empty">아직 발행된 카드뉴스가 없어요. 매일 아침 6시 40분에 만들어집니다.</p>'; return; }
+      sel.innerHTML = days.map(d => `<option value="${esc(d.date)}">${esc(d.date)} (${d.count}장)</option>`).join('');
+      const want = new URLSearchParams(location.search).get('day');
+      const day = days.some(d => d.date === want) ? want : days[0].date;
+      sel.value = day;
+      load(day);
+      sel.addEventListener('change', () => load(sel.value));
+    }).catch(() => { grid.innerHTML = '<p class="cn-empty">카드뉴스 목록을 불러올 수 없어요.</p>'; });
+  </script>
+</body>
+</html>

@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-01-ai-threat-to-encryption-rsa-rumor.md",
+      "title": "AI가 암호의 기둥을 흔들었다? — '소인수분해 돌파' 소문과 지금 알아야 할 것",
+      "category": "AI",
+      "date": "2026-12-01",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "description": "프런티어 AI 연구소가 큰 수를 훨씬 쉽게 소인수분해하는 수학적 돌파를 이뤘다는 소문이 퍼졌다. 사실이라면 인터넷 보안의 기둥인 RSA 암호가 흔들린다. 다만 아직 증거는 없고, 앤트로픽·오픈AI는 확인도 부인도 하지 않았다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-01-ai-threat-to-encryption-rsa-rumor.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-01-anthropic-14-day-pause-rsi.md",
+      "title": "앤트로픽, 새 모델에 '14일 대기' 건다 — 차세대 모델 학습은 최소 6주 연기",
+      "category": "AI",
+      "date": "2026-12-01",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=217958",
+      "description": "앤트로픽이 새 AI 모델을 다음 세대 모델 개발에 투입하기 전 14일의 대기 기간을 두고, 차세대 모델 사전학습을 11월에서 내년 1월로 최소 6주 미룬다. 기술 인력 100명 이상도 안전성 업무로 옮긴다. 아모데이 CEO는 법으로 60~90일 대기를 의무화하자고 제안했다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/217958_222373_5416.jpg",
+      "imageFallback": "images/cards/2026-12-01-anthropic-14-day-pause-rsi.svg",
+      "imageType": "kept"
+    },
+    {
+      "filename": "2026-12-01-nvidia-export-compliance-fleet-intelligence.md",
+      "title": "엔비디아, 청문회 하루 앞두고 해외 클라우드에 'GPU 추적 도구' 의무화 — 중국 우회수출 의혹에 준법감시인 신설",
+      "category": "경제·주식",
+      "date": "2026-12-01",
+      "source": "한국경제",
+      "sourceUrl": "https://www.hankyung.com/article/2026120103887",
+      "description": "AI 칩의 중국 우회수출 의혹이 커지자 엔비디아가 CEO·이사회 직속 최고준법감시인을 신설하고, 해외 AI 클라우드 업체에 GPU 위치 검증 도구 '플릿 인텔리전스' 사용을 의무화했다. 젠슨 황 CEO의 의회 비공개 증언을 하루 앞둔 발표다.",
+      "image": "https://img.hankyung.com/photo/202612/01.46461890.1.jpg",
+      "imageFallback": "images/cards/2026-12-01-nvidia-export-compliance-fleet-intelligence.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-01-samsung-hynix-surge-foreign-buying.md",
+      "title": "삼성전자 7%·SK하이닉스 11% 급등 — 외국인, 3개월여 만에 최대 2.8조 순매수",
+      "category": "경제·주식",
+      "date": "2026-12-01",
+      "source": "글로벌경제신문",
+      "sourceUrl": "https://www.getnews.co.kr/news/articleView.html?idxno=888981",
+      "description": "30일 삼성전자는 7.04% 오른 19만1700원, SK하이닉스는 11.44% 오른 123만7000원에 마감했다. 외국인은 유가증권시장에서 2조8791억원을 순매수해 8월 14일 이후 최대 규모를 기록했고, 순매수 1·2위가 SK하이닉스와 삼성전자였다.",
+      "image": "https://cdn.getnews.co.kr/news/photo/202611/888981_548143_347.jpg",
+      "imageFallback": "images/cards/2026-12-01-samsung-hynix-surge-foreign-buying.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-11-30-stripe-black-friday-ai-shopping-agents.md",
       "title": "블랙프라이데이, AI 쇼핑 에이전트가 가장 바빴던 날 — 스트라이프 '결제 건수 71%↑, 첫 사용자 3분의 1'",
       "category": "AI",

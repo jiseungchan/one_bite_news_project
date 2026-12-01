@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-02-openai-fundraising-struggle-anthropic-ipo.md",
+      "title": "오픈AI, 몸값 낮춰도 투자 유치 난항 — 앤트로픽 상장이 드러낸 '적자 24배' 격차",
+      "category": "AI",
+      "date": "2026-12-02",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218001",
+      "description": "오픈AI가 기업가치를 1조4000억달러 이상에서 1조2500억달러로, 조달 목표를 300억달러에서 최대 200억달러로 낮췄지만 투자 기한을 연장할 만큼 자금 모집에 애를 먹고 있다. 앤트로픽 상장으로 두 회사의 수익성 격차가 부각된 탓이다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218001_222421_478.jpg",
+      "imageFallback": "images/cards/2026-12-02-openai-fundraising-struggle-anthropic-ipo.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-02-nvidia-gpu-oversupply-rental-prices.md",
+      "title": "엔비디아 GPU 공급 과잉 조짐 — 서버 판매 제안 쏟아지고 장기 임대료 최대 40% 하락",
+      "category": "나노·소재",
+      "date": "2026-12-02",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=217980",
+      "description": "미국의 중국 AI 칩 원격 이용 규제와 데이터센터 건설 지연으로, 엔비디아 블랙웰 서버의 납기가 당겨지고 할인이 늘었다. 일부 고성능 GPU 장기 임대료는 최근 몇 주 사이 30~40% 떨어졌다. 다만 일시적 충격이라는 시각도 있다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/217980_222396_2746.png",
+      "imageFallback": "images/cards/2026-12-02-nvidia-gpu-oversupply-rental-prices.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-02-china-robot-export-controls.md",
+      "title": "중국, 휴머노이드·로봇견 수출 통제 — 본체는 일부, 운영체제·AI 훈련 기술은 전부 묶었다",
+      "category": "경제·주식",
+      "date": "2026-12-02",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=217982",
+      "description": "중국 상무부와 해관총서가 군사 활용이 가능한 일부 다리형 로봇과 관련 기술의 수출을 12월 29일부터 허가제로 바꾼다. 로봇 운영체제·AI 모델 훈련 시스템 등 핵심 기술 규제는 모든 다리형 로봇에 적용된다. 발표 뒤 유니트리 주가는 장중 8% 내렸다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/217982_222398_1415.png",
+      "imageFallback": "images/cards/2026-12-02-china-robot-export-controls.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-02-anthropic-lattice-cryptography-result.md",
+      "title": "'폭탄급 암호 해독' 소문의 정체 — 앤트로픽이 찾은 건 RSA가 아니라 '격자 암호'의 균열",
+      "category": "AI",
+      "date": "2026-12-02",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "description": "며칠간 이어진 'AI가 암호를 깼다'는 소문 끝에 앤트로픽이 결과를 공개했다. 대상은 RSA가 아니라 양자내성 표준 ML-KEM·ML-DSA가 기대는 격자 암호였고, 매우 큰 키에서만 기존보다 빠른 알고리즘이다. 회사와 전문가 패널 모두 '당장 실질적 위협은 없다'고 밝혔다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/numbers.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-02-anthropic-lattice-cryptography-result.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-01-samsung-hynix-surge-foreign-buying.md",
       "title": "삼성전자 7%·SK하이닉스 11% 급등 — 외국인, 3개월여 만에 최대 2.8조 순매수",
       "category": "경제·주식",

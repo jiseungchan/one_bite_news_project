@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-03-jensen-huang-admits-china-chip-smuggling.md",
+      "title": "증거 없다'던 젠슨 황, 中 AI칩 밀반출 인정 — 메가스피드 의혹엔 '모르겠다",
+      "category": "경제·주식",
+      "date": "2026-12-03",
+      "source": "한국경제",
+      "sourceUrl": "https://www.hankyung.com/article/202612025777i",
+      "description": "엔비디아 젠슨 황 CEO가 미 하원 의원 질의에 '칩 밀수가 발생했다는 보도를 접했고, 이를 부인하지 않는다'고 답했다. 2025년 5월 '증거가 없다'던 입장을 뒤집었지만, 데이터센터 업체 메가스피드의 대중국 유출 의혹은 부인하고 판매 수량·실사 내용엔 '모른다'고 해 비판을 받았다.",
+      "image": "https://img.hankyung.com/photo/202612/ZA.46611017.1.jpg",
+      "imageFallback": "images/cards/2026-12-03-jensen-huang-admits-china-chip-smuggling.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-03-ember-wind-solar-cheaper-grid.md",
+      "title": "풍력+태양광은 '짝'일 때 싸다 — 엠버 '세계 인구 4분의 3, MWh당 100달러 미만 전력 가능'",
+      "category": "에너지",
+      "date": "2026-12-03",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "description": "에너지 싱크탱크 엠버가 전 세계 10년치 날씨 데이터를 시간 단위로 분석한 결과, 풍력·태양광·배터리에 약간의 예비 전원을 더하면 세계 인구 약 4분의 3이 사는 지역에서 메가와트시당 100달러 미만으로 전력 수요를 맞출 수 있었다. 다만 수요의 약 10%는 가스처럼 필요할 때 켤 수 있는 전원이 맡는다는 가정이 붙는다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2248716402.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-03-ember-wind-solar-cheaper-grid.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-03-belfort-labs-fhe-encrypted-llm.md",
+      "title": "AI 회사도 내 질문을 못 본다 — 벨포트랩스, 완전동형암호 LLM '벨-제로' 연구 프리뷰 공개",
+      "category": "AI",
+      "date": "2026-12-03",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218033",
+      "description": "벨기에 루벤가톨릭대 암호학 연구팀에서 출발한 스타트업 벨포트랩스가 질문과 답변을 암호화한 채로 처리하는 LLM '벨-제로(Bel-0)'를 연구용 프리뷰로 공개했다. 기존 학계 시제품보다 20배 이상 빠르지만, 암호화하지 않은 모델보다 약 70배 느리고, 일반 LLM보다 운영 비용이 600배 이상 높다(와이어드 보도).",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218033_222452_479.png",
+      "imageFallback": "images/cards/2026-12-03-belfort-labs-fhe-encrypted-llm.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-03-aws-trainium4-10x-performance.md",
+      "title": "아마존 '트레이니엄4 성능 10배로' — 목표는 높였지만 실서비스는 내년 하반기",
+      "category": "나노·소재",
+      "date": "2026-12-03",
+      "source": "한국경제",
+      "sourceUrl": "https://www.hankyung.com/article/202612023107i",
+      "description": "AWS가 차세대 AI 반도체 트레이니엄4의 연산 성능을 전작 대비 10배(FP4 기준)로 끌어올릴 전망이라고 밝혔다. 올해 초 목표치 6배를 웃돌고 메모리 대역폭도 5배로 늘리지만, 실서비스 투입은 내년 하반기로 발표부터 약 2년이 걸린다.",
+      "image": "https://img.hankyung.com/photo/202612/01.46607616.1.jpg",
+      "imageFallback": "images/cards/2026-12-03-aws-trainium4-10x-performance.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-02-openai-fundraising-struggle-anthropic-ipo.md",
       "title": "오픈AI, 몸값 낮춰도 투자 유치 난항 — 앤트로픽 상장이 드러낸 '적자 24배' 격차",
       "category": "AI",

@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-04-us-match-act-duv-export-controls.md",
+      "title": "미국 'MATCH 법' 탄력 — EUV 다음은 저사양 DUV 노광장비, 중국은 범용 칩 증설까지 막힐 판",
+      "category": "나노·소재",
+      "date": "2026-12-04",
+      "source": "한국경제",
+      "sourceUrl": "https://www.hankyung.com/article/2026120382221",
+      "description": "젠슨 황 스캔들 이후 미 의회에 계류돼 있던 대중국 반도체 장비 규제 법안 'MATCH'에 힘이 실리고 있다. 통과되면 저사양 DUV 노광장비의 중국 판매와 기존 장비 현지 보수까지 사실상 막힌다. 중국의 노광장비 국산화율은 18%에 그친다. 삼성전자 등 한국 기업의 중국 공장에 미치는 영향은 제한적일 전망이다.",
+      "image": "images/cards/2026-12-04-us-match-act-duv-export-controls.svg",
+      "imageFallback": "images/cards/2026-12-04-us-match-act-duv-export-controls.svg",
+      "imageType": "card"
+    },
+    {
+      "filename": "2026-12-04-openai-jalapeno-chip-300mw-deployment.md",
+      "title": "오픈AI 자체 칩 '할라페뇨', 300MW 규모 첫 상용 배치 추진 — SB에너지 데이터센터에 깔고 엔비디아 의존 줄인다",
+      "category": "AI",
+      "date": "2026-12-04",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218070",
+      "description": "오픈AI가 브로드컴과 공동 개발한 첫 자체 AI 칩 '할라페뇨'를 300MW 규모로 상용 배치하는 방안을 추진한다. 소프트뱅크 계열 SB에너지가 텍사스 오스틴 인근에 짓는 1.2GW 데이터센터 단지가 무대다. ChatGPT 주간 활성 사용자가 12억 명을 넘은 지금, 추론 비용을 줄이려는 포석이다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218070_222498_5028.png",
+      "imageFallback": "images/cards/2026-12-04-openai-jalapeno-chip-300mw-deployment.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-04-google-medgemma-2-offline-health-ai.md",
+      "title": "인터넷 없이 폰에서 돌아가는 의료 AI — 구글 '메드젬마 2' 공개, 프런티어 모델엔 못 미쳐도 '내 기기 안'이 무기",
+      "category": "AI",
+      "date": "2026-12-04",
+      "source": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+      "description": "구글이 의료용 공개 AI 모델 '메드젬마 2'를 내놨다. 작은 E4B 버전은 스마트폰·태블릿·노트북에서 완전히 오프라인으로 돌아가고, 26B 버전은 질문마다 40억 개 파라미터만 쓴다. 4개 의료 벤치마크 모두에서 기반 모델 젬마 4를 앞섰지만, 일부 시험에선 클로드 오퍼스 5·GPT-5.6 Sol 같은 이전 세대 프런티어 모델에도 크게 뒤졌다.",
+      "image": "images/cards/2026-12-04-google-medgemma-2-offline-health-ai.svg",
+      "imageFallback": "images/cards/2026-12-04-google-medgemma-2-offline-health-ai.svg",
+      "imageType": "card"
+    },
+    {
+      "filename": "2026-12-04-china-bigtech-shift-nvidia-budget-domestic-chips.md",
+      "title": "텐센트·알리바바·바이트댄스, 엔비디아 칩 예산 중국산으로 돌린다 — 해외 GPU 임대길 막히자 예산 재편",
+      "category": "경제·주식",
+      "date": "2026-12-04",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218065",
+      "description": "로이터에 따르면 중국 빅테크 3사가 엔비디아 AI 칩과 해외 컴퓨팅 서비스에 배정했던 내년 예산 일부를 중국산 칩 구매와 자체 반도체 개발로 돌린다. 텐센트는 최소 300억위안이던 엔비디아 칩 예산의 최대 절반을 중국 업체로 돌리는 방안을 검토 중이다. 다만 중국 빅테크의 전체 AI 투자 규모는 줄어들 전망이다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218065_222493_3039.png",
+      "imageFallback": "images/cards/2026-12-04-china-bigtech-shift-nvidia-budget-domestic-chips.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-03-jensen-huang-admits-china-chip-smuggling.md",
       "title": "증거 없다'던 젠슨 황, 中 AI칩 밀반출 인정 — 메가스피드 의혹엔 '모르겠다",
       "category": "경제·주식",

@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-05-us-chip-curbs-asia-data-center-loans.md",
+      "title": "미 칩 수출통제 불똥, 아시아 AI 데이터센터 대출로 — 인니 잔코어 31억달러 대출 멈칫, 한국 부지 사업도 심사대",
+      "category": "경제·주식",
+      "date": "2026-12-05",
+      "source": "Reuters (AOL 게재)",
+      "sourceUrl": "https://www.aol.com/articles/us-chip-curbs-prompt-tighter-083301000.html",
+      "description": "11월 19일 시행된 미국의 새 반도체 수출통제로 아시아 AI 데이터센터 대출 심사가 깐깐해지고 있다. 인도네시아 네오클라우드 잔코어의 최대 31억달러 대출은 신디케이션이 멈췄고, 샤오훙슈를 위한 한국 부지 사업도 라이선스 필요 여부를 두고 질문을 받고 있다. 은행들은 칩 구매 자금 인출 전에 미국 라이선스 증빙을 요구할 수 있다.",
+      "image": "https://hermes.media.transform.aol.com/42179b6f4f74fa94f9271502dbb720c455afb94b/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/04/bd77c0bf-2be3-325c-996f-9e259f1dc12e/a20689fe-d569-4ace-8cae-dfef7fc47a40.jpg",
+      "imageFallback": "images/cards/2026-12-05-us-chip-curbs-asia-data-center-loans.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-05-pfizer-ai-drug-development-creeping-in.md",
+      "title": "화이자 'AI는 이미 신약 개발 곳곳에' — '10년 안에 알츠하이머를 과거로' 장담과 달리 조금씩 스며드는 변화",
+      "category": "AI",
+      "date": "2026-12-05",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "description": "앤트로픽 CEO 다리오 아모데이는 AI가 10년 안에 알츠하이머·심장마비·정신질환을 '과거의 유물'로 만들 것이라고 주장한다. MIT 테크놀로지 리뷰는 신약이 사람 대상 시험에만 보통 7년이 걸린다며 회의적으로 본다. 대신 화이자는 문서 작성부터 140개국 안전성 보고서 분석까지 AI를 쓰며, 후기 임상에 올릴 유망 신약 수를 두 배로 늘리는 것을 목표로 한다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-05-pfizer-ai-drug-development-creeping-in.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-05-microsoft-mai-transcribe-2-5.md",
+      "title": "MS, 1시간 음성을 6초 안에 받아쓴다 — 'MAI 트랜스크라이브 2.5', 오픈AI 대비 8.7배 빠르고 1시간에 0.1달러",
+      "category": "AI",
+      "date": "2026-12-05",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218121",
+      "description": "마이크로소프트가 3일(현지시간) 음성인식 모델 'MAI 트랜스크라이브 2.5'를 출시했다. 1시간 분량 음성을 6초 이내에 텍스트로 바꾸며, 아티피셜 애널리시스 평가에서 처리 속도가 오픈AI 'GPT 트랜스크라이브'의 8.7배였다. 단어 오류율은 23% 줄였고 지원 언어는 65개로 늘었다. 가격은 음성 1시간당 0.10달러.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218121_222567_2149.jpg",
+      "imageFallback": "images/cards/2026-12-05-microsoft-mai-transcribe-2-5.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-05-kospi-plunge-openai-revenue-shock.md",
+      "title": "코스피 5% 급락, 삼성전자·SK하이닉스 6%대 하락 — 오픈AI 매출 둔화 여파, 증권가 'AI 수요 둔화 아닌 모델 간 경쟁'",
+      "category": "경제·주식",
+      "date": "2026-12-05",
+      "source": "한국경제",
+      "sourceUrl": "https://www.hankyung.com/article/2026120406586",
+      "description": "4일 코스피가 5.01% 급락한 5241.55에 마감했다. 장 초반 5682.55까지 올랐다가 오픈AI 매출 성장 둔화 소식에 반전했고, 삼성전자는 6.07%, SK하이닉스는 6.28% 내렸다. 한화투자증권은 'AI 수요 둔화보다 모델 간 경쟁 심화가 본질'이라고 분석했다. 다음 주 미국 물가지표·FOMC·브로드컴 실적이 변수다.",
+      "image": "https://img.hankyung.com/photo/202612/01.46640997.1.jpg",
+      "imageFallback": "images/cards/2026-12-05-kospi-plunge-openai-revenue-shock.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-04-us-match-act-duv-export-controls.md",
       "title": "미국 'MATCH 법' 탄력 — EUV 다음은 저사양 DUV 노광장비, 중국은 범용 칩 증설까지 막힐 판",
       "category": "나노·소재",

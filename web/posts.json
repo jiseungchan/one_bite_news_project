@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-06-samsung-modexus-data-center-cooling-deal.md",
+      "title": "삼성전자, 미국 데이터센터 냉각업체 '모덱서스' 인수 막바지 협상 — 플랙트 이어 AI 데이터센터 '열 관리' 승부수",
+      "category": "경제·주식",
+      "date": "2026-12-06",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218144",
+      "description": "블룸버그에 따르면 삼성전자가 미국 위스콘신의 데이터센터 냉각업체 모덱서스 솔루션스를 현금 인수하는 막바지 협상을 진행 중이며 이르면 다음 주 발표할 수 있다. 모덱서스의 7~9월 데이터센터 부문 매출은 4억3970만달러로 95% 늘었고, 2027~2029년 40억달러 이상 공급 능력을 확보했다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218144_222606_5613.jpg",
+      "imageFallback": "images/cards/2026-12-06-samsung-modexus-data-center-cooling-deal.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-06-korea-mcp-hbm-ssd-exports-november.md",
+      "title": "HBM 담긴 '복합구조칩' 수출, 11개월째 세 자릿수 증가 — 올해 누적 1142억달러로 반도체 수출의 4분의 1",
+      "category": "경제·주식",
+      "date": "2026-12-06",
+      "source": "연합뉴스 (파이낸셜뉴스 게재)",
+      "sourceUrl": "https://www.fnnews.com/news/202612050805478930",
+      "description": "산업통상부 11월 수출입 동향 세부 자료에 따르면 HBM이 포함된 복합구조칩(MCP) 수출이 11월 139억7400만달러(198.9%↑)로 11개월 연속 세 자릿수 증가했다. 1~11월 누적은 1142억2900만달러로 지난해 연간의 2배를 넘었고, 기업용 SSD 수출도 469.1% 늘었다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/05/202612050805454083_e.jpg",
+      "imageFallback": "images/cards/2026-12-06-korea-mcp-hbm-ssd-exports-november.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-06-kakao-kanana2-audio-encoder-open-source.md",
+      "title": "카카오, AI의 '귀' 오디오 인코더 2종 오픈소스 공개 — 한국어 음성 인식 오류율, 엔비디아 모델보다 68% 낮춰",
+      "category": "AI",
+      "date": "2026-12-06",
+      "source": "인공지능신문",
+      "sourceUrl": "https://www.aitimes.kr/news/articleView.html?idxno=43049",
+      "description": "카카오가 자체 개발한 '카나나2 오디오 인코더' 2종(약 6억·1억2000만 파라미터)을 허깅페이스에 공개했다. 80ms 단위 실시간 인식 평가에서 한국어 평균 문자 오류율 6.52%로 엔비디아 '네모트론 3.5'보다 약 68% 낮았고, 처리 단위를 80ms~30초로 조절할 수 있다.",
+      "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43049_64605_5951_v150.jpg",
+      "imageFallback": "images/cards/2026-12-06-kakao-kanana2-audio-encoder-open-source.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-06-air-breathing-satellites-vleo-race.md",
+      "title": "공기를 연료로 쓰는 위성 엔진 — 초저궤도(VLEO) 선점 경쟁에 미국·유럽·인도·중국이 뛰어들었다",
+      "category": "물리·우주",
+      "date": "2026-12-06",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "description": "고도 400km 아래 초저궤도(VLEO)는 통신은 빠르고 영상은 선명하지만, 옅은 공기의 저항 때문에 위성이 금세 떨어진다. 그 공기를 퍼 담아 추진제로 쓰는 '공기 흡입식 전기 추진' 개발 경쟁에 DARPA·레드와이어, 스페인 크레이오스, 인도 벨라트릭스, 중국이 뛰어들었다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-06-air-breathing-satellites-vleo-race.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-05-us-chip-curbs-asia-data-center-loans.md",
       "title": "미 칩 수출통제 불똥, 아시아 AI 데이터센터 대출로 — 인니 잔코어 31억달러 대출 멈칫, 한국 부지 사업도 심사대",
       "category": "경제·주식",

@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-08-samsung-skhynix-memory-substrate-price-hike.md",
+      "title": "삼성·SK하이닉스, 메모리 기판값 올해 두 번째 인상 — DDR5 기판 약 15%↑, 이번엔 '원가'보다 '물량 확보'가 이유",
+      "category": "나노·소재",
+      "date": "2026-12-08",
+      "source": "The Korea Herald",
+      "sourceUrl": "https://koreaherald.com/article/10961395",
+      "description": "삼성전자가 주요 협력사와 PC·서버용 DDR5 메모리 패키지 기판 구매가격을 약 15% 올리기로 합의했고, SK하이닉스도 추가 인상을 협상 중이다. 상반기 10~15% 인상에 이은 올해 두 번째다. 기판 업체들이 AI 프로세서용 고수익 제품에 투자를 집중한 것도 범용 메모리 기판 공급이 달린 한 이유다.",
+      "image": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.57c27dab56944711b8f47a53aab4227d_P1.jpg",
+      "imageFallback": "images/cards/2026-12-08-samsung-skhynix-memory-substrate-price-hike.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-08-pretrainbench-ai-agents-pretrain-16-gpus.md",
+      "title": "AI에게 GPU 16개·24시간 주고 언어모델 개발을 맡겼더니 — 프리트레인벤치, 일부 사람이 만든 모델보다 적은 연산으로 더 높은 점수",
+      "category": "AI",
+      "date": "2026-12-08",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218183",
+      "description": "MATS 리서치·튀빙겐 AI 센터 등이 공개한 '프리트레인벤치'에서 AI 에이전트가 H100 16개와 24시간만으로 언어모델을 사전학습했다. 최고 모델은 22개 벤치마크 종합 36.6점으로, 공개 기록 기준 최종 학습 연산이 약 5배 많은 스탠퍼드 '델파이 3.4B'(28.8점)를 앞섰다. 다만 새 학습 기법은 나오지 않았다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218183_222658_5920.png",
+      "imageFallback": "images/cards/2026-12-08-pretrainbench-ai-agents-pretrain-16-gpus.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-08-openai-pachocki-perplexity-stopping-point.md",
+      "title": "오픈AI 수석과학자 '멈출 지점을 정해야 한다' — 야쿠프 파호츠키, 회사끼리 '넘지 않을 선'을 퍼플렉시티로 긋자",
+      "category": "AI",
+      "date": "2026-12-08",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "description": "오픈AI 수석과학자 야쿠프 파호츠키가 MIT 테크놀로지 리뷰 인터뷰에서 AI 군비 경쟁을 가장 우려한다며, 경쟁사들이 공통 지표(퍼플렉시티)로 진척을 비교하고 정렬 연구가 따라잡을 때까지 넘지 않을 능력 상한선을 합의하자고 제안했다. 앤트로픽은 12월 4일 자체 퍼플렉시티 점수를 공개했지만, 단일 지표로는 한계가 있다고 지적했다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-08-openai-pachocki-perplexity-stopping-point.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-08-congress-lutnick-export-control-authority-nvidia.md",
+      "title": "미 의회 '러트닉, 해명 못하면 수출통제 권한 뺏는다' — 엔비디아 칩 중국 유출 논란, 상원은 엔비디아 이사진 증언까지 추진",
+      "category": "경제·주식",
+      "date": "2026-12-08",
+      "source": "글로벌이코노믹",
+      "sourceUrl": "https://www.g-enews.com/article/World/2026/12/2026120709105444299a1f309431_1",
+      "description": "엔비디아 첨단 AI 칩의 중국 유출 의혹을 두고 미 의회가 하워드 러트닉 상무장관을 압박하고 있다. 공화당 케네디 상원의원은 해명이 부족하면 수출통제 권한을 재무부·국무부로 넘길 수 있다고 했고, 팀 스콧 상원 은행위원장은 엔비디아 이사진 증언을 요청하겠다고 밝혔다. 러트닉 장관은 17일 상원 은행위원회에 출석할 예정이다.",
+      "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261207091126037299a1f30943117511616074.jpg",
+      "imageFallback": "images/cards/2026-12-08-congress-lutnick-export-control-authority-nvidia.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-07-youtube-fully-ai-music-subscription-payouts.md",
       "title": "유튜브, 'AI로만 만든 음악'엔 구독료 몫 안 준다 — 광고 수익은 허용, 가수 목소리 흉내 AI도 자동 탐지",
       "category": "AI",

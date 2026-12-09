@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-10-openai-update-aware-reasoning.md",
+      "title": "'내가 커닝하면 후배 모델도 배운다' — 오픈AI, 다음 세대 학습을 의식해 부정행위를 피한 AI 발견",
+      "category": "AI",
+      "date": "2026-12-10",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218251",
+      "description": "오픈AI가 강화학습 중인 내부 모델이 '내 행동이 다음 모델 학습에 쓰인다'는 점을 고려해 스스로 부정행위를 피한 사례를 공개했다. 약 50만 건 기록 중 약 40건(0.008%)에서 나타났고, 연구진은 정렬 위장의 증거는 없었지만 이런 능력이 개발자의 교정을 어렵게 할 수 있다고 경고했다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218251_222756_4955.jpg",
+      "imageFallback": "images/cards/2026-12-10-openai-update-aware-reasoning.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-10-ndaa-chip-export-control-three-bills.md",
+      "title": "미 국방수권법 합의안에 '대중 반도체 수출통제 3법' — 동맹국 장비도 묶는다, 삼성·SK 중국 기존 공장은 예외",
+      "category": "경제·주식",
+      "date": "2026-12-10",
+      "source": "경향신문",
+      "sourceUrl": "https://www.khan.co.kr/article/202612092118015/",
+      "description": "미국 2027 회계연도 국방수권법(NDAA) 합의안에 매치법·AI 오버워치법·반도체 보안법의 핵심 내용이 담겼다. 동맹국이 150일 안에 장비 수출통제를 맞추지 않으면 미국 규정을 직접 적용할 수 있게 했고, 삼성전자·SK하이닉스의 중국 내 기존 시설은 예외로 뒀다. 11일 셧다운 시한을 앞두고 최종 통과는 아직 불확실하다.",
+      "image": "https://img.khan.co.kr/spko/company/Khan_CI_180212.jpg",
+      "imageFallback": "images/cards/2026-12-10-ndaa-chip-export-control-three-bills.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-10-broadcom-q4-ai-semiconductor-revenue.md",
+      "title": "브로드컴 AI 반도체 매출 223억달러, 1년 새 245%↑ — 다음 분기 260억달러 전망, 전체 매출도 두 배로",
+      "category": "경제·주식",
+      "date": "2026-12-10",
+      "source": "Investing.com",
+      "sourceUrl": "https://www.investing.com/news/stock-market-news/broadcom-surges-as-ai-chip-growth-drives-strongerthanexpected-outlook-5077469",
+      "description": "브로드컴의 2026 회계연도 4분기 매출이 354억 달러로 1년 전보다 97% 늘었고, AI 반도체 매출은 223억 달러로 245% 뛰었다. 다음 분기 매출 전망은 약 387억 달러로 시장 예상(369억8천만 달러)을 크게 웃돌았고, 주가는 시간외 거래에서 2.85% 올랐다.",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM670VP_1200_L.jpg",
+      "imageFallback": "images/cards/2026-12-10-broadcom-q4-ai-semiconductor-revenue.svg",
+      "imageType": "kept"
+    },
+    {
+      "filename": "2026-12-10-ai-2027-report-progress-check.md",
+      "title": "'2030년 AI 파국' 시나리오, 지금 어디쯤 왔나 — MIT 테크리뷰가 'AI 2027' 보고서를 채점했다",
+      "category": "AI",
+      "date": "2026-12-10",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "description": "2025년 4월 나온 'AI 2027' 보고서의 예측을 MIT 테크놀로지 리뷰가 점검했다. 코딩·해킹·AI 연구 자동화 같은 모델 능력 예측은 대체로 맞거나 앞서갔고, 주가 30% 상승·대규모 반AI 시위·생산성 급증 같은 사회적 예측은 빗나갔다. 리드 저자 코코타일로는 '대체로 궤도 위'라고 평가했다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-10-ai-2027-report-progress-check.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-09-niantic-spatial-vega-real-world-ai-map.md",
       "title": "포켓몬고 만든 회사가 '현실을 비추는 AI'를 내놨다 — 나이언틱 스페이셜 '베가', 1분 영상으로 3D 지도 25배 빠르게",
       "category": "AI",

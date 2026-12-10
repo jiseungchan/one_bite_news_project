@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-11-tsmc-november-2026-revenue.md",
+      "title": "TSMC 11월 매출 5619억 대만달러, 1년 새 63.5%↑ — 전달보다는 4.3% 줄었지만 1~11월 누적 45.3% 성장",
+      "category": "나노·소재",
+      "date": "2026-12-11",
+      "source": "TSMC (미 SEC 공시)",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
+      "description": "TSMC가 10일 공시한 11월 연결 매출은 약 5619억 대만달러로 1년 전보다 63.5% 늘었다. 10월보다는 4.3% 줄었고, 1~11월 누적은 5조475억 대만달러로 45.3% 증가했다. 로이터는 약 170억 달러로 환산하며 AI 고객 수요가 강하다는 신호라고 전했다.",
+      "image": "images/cards/2026-12-11-tsmc-november-2026-revenue.svg",
+      "imageFallback": "images/cards/2026-12-11-tsmc-november-2026-revenue.svg",
+      "imageType": "card"
+    },
+    {
+      "filename": "2026-12-11-openai-mazda-agents-car-design.md",
+      "title": "AI 에이전트 16개가 팀을 짜 SUV 공기저항 9.3% 줄였다 — 오픈AI·마쓰다, '부품 하나 최적화하면 차 전체는 나빠지는' 함정도 확인",
+      "category": "AI",
+      "date": "2026-12-11",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218296",
+      "description": "오픈AI가 마쓰다와 함께 AI 에이전트 16개를 4팀으로 묶어 2017년형 CX-5 디자인을 다듬었고, 시뮬레이션에서 원래보다 공기저항을 9.3% 줄였다. 앞서 단일 모델이 전면 패널만 고쳤을 땐 부품 성능은 12.8% 좋아졌지만 차 전체 공기저항은 오히려 늘었다. 모든 결과는 시뮬레이션이며 실차 시험은 아니다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218296_222875_5223.png",
+      "imageFallback": "images/cards/2026-12-11-openai-mazda-agents-car-design.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-11-nscale-monarch-pause-nvidia-10q.md",
+      "title": "엔비디아가 공시에 적은 경고, 하루 만에 현실로 — 영국 엔스케일, 앤트로픽용 8GW 데이터센터 공사 감속",
+      "category": "경제·주식",
+      "date": "2026-12-11",
+      "source": "Quartz",
+      "sourceUrl": "https://qz.com/nscale-from-crypto-miner-spin-out-to-pausing-monarch",
+      "description": "엔비디아가 9일 늦게 낸 분기 보고서에서 네오클라우드 파트너들의 자금 조달 지연을 경고했고, 10일 영국 엔스케일이 미국 웨스트버지니아 '모나크' 캠퍼스 공사를 단계적으로 줄이기 시작했다. 엔스케일은 상반기 매출 1억4060만 달러에 순손실 10억2000만 달러, 부채 80억 달러 이상을 안고 있다.",
+      "image": "images/cards/2026-12-11-nscale-monarch-pause-nvidia-10q.svg",
+      "imageFallback": "images/cards/2026-12-11-nscale-monarch-pause-nvidia-10q.svg",
+      "imageType": "card"
+    },
+    {
+      "filename": "2026-12-11-mit-gas-stations-ev-transition.md",
+      "title": "전기차가 늘면 주유소는 몇 개나 남겨야 할까 — 캐나다 연구 '앨버타 도시 주유소 94% 없애도 운전자 지원 가능'",
+      "category": "에너지",
+      "date": "2026-12-11",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+      "description": "캐나다 캘거리대 연구진이 앨버타주 실제 주유소 위치로 도시 내 이동을 시뮬레이션했더니, 주유소를 70~80% 줄일 때까지는 '주유 때문에 더 달리는 거리'가 천천히 늘었다. 인구 3만5000명 도시 스프루스그로브는 37곳 중 약 7곳이면 됐다. 다만 전환 막바지 부담은 오래된 차를 타는 저소득층에 몰린다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AdobeStock_123354546.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-11-mit-gas-stations-ev-transition.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-10-openai-update-aware-reasoning.md",
       "title": "'내가 커닝하면 후배 모델도 배운다' — 오픈AI, 다음 세대 학습을 의식해 부정행위를 피한 AI 발견",
       "category": "AI",

@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-12-us-bis-quantum-chip-export-licenses.md",
+      "title": "미국, 양자컴·반도체 '병목 기술' 4가지에 전 세계 수출허가 — 극저온 냉각기·후면전력 설계 SW까지, 15일 시행",
+      "category": "나노·소재",
+      "date": "2026-12-12",
+      "source": "Converge Digest",
+      "sourceUrl": "https://convergedigest.com/us-imposes-worldwide-export-controls-quantum-semiconductor-bottlenecks/",
+      "description": "미 상무부 산업안보국(BIS)이 양자컴퓨터·첨단 반도체에 쓰이는 4가지 기술에 대해 모든 나라로의 수출에 허가를 받도록 하는 임시 최종 규정을 냈다. 대형 헬륨 냉각기, 극저온 칩 설계 SW, 초안정 공진기, 후면 전력 공급(BSPD) 설계 SW·기술이 대상이며 12월 15일 시행된다.",
+      "image": "https://eadn-wc01-8182785.nxedge.io/wp-content/uploads/2026/12/generic-quantum-scaled.jpeg",
+      "imageFallback": "images/cards/2026-12-12-us-bis-quantum-chip-export-licenses.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-12-korea-exports-december-1-10.md",
+      "title": "12월 1~10일 수출 377억달러 '역대 최대' — 반도체 181억달러로 243.8%↑, 전체 수출의 48.1%",
+      "category": "경제·주식",
+      "date": "2026-12-12",
+      "source": "뉴스핌",
+      "sourceUrl": "https://www.newspim.com/news/view/20261211000284",
+      "description": "관세청이 11일 발표한 12월 1~10일 수출은 377억달러로 1년 전보다 83.4% 늘어 같은 기간 기준 역대 최대였다. 반도체 수출은 181억달러로 243.8% 급증했고 전체 수출의 48.1%를 차지했다. 무역수지는 111억달러 흑자.",
+      "image": "https://img.newspim.com/news/2026/12/01/2612010919577001_691_tc.jpg",
+      "imageFallback": "images/cards/2026-12-12-korea-exports-december-1-10.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-12-alphafold-kinome.md",
+      "title": "알파폴드가 '구조'에서 '신호'로 — 구글 딥마인드 '알파폴드 키놈', 세포 속 스위치가 어디를 누르는지 예측한다",
+      "category": "AI",
+      "date": "2026-12-12",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218337",
+      "description": "구글 딥마인드가 단백질 사이 신호 전달을 예측하는 '알파폴드 키놈'을 공개했다. 인산화 효소(키나아제)가 어떤 단백질의 어디에 작용하는지 맞히는 모델로, 진짜 효소의 순위 중앙값이 기존 방법 33위에서 12위로 올라왔다. 6개 생물종 1억5000만 건 넘는 예측도 무료로 풀었다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218337_222896_4925.png",
+      "imageFallback": "images/cards/2026-12-12-alphafold-kinome.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-12-ai-ivf-biocreep.md",
+      "title": "시험관 시술에 AI가 들어왔다, 그런데 정말 돕고 있나 — 무작위 시험 임신율 46.5% 대 48.2%, '바이오크립' 경고",
+      "category": "AI",
+      "date": "2026-12-12",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "description": "런던에서 열린 프로그레스 교육 재단 연례 회의의 주제는 '시험관 시술(IVF) 속 AI'였다. 배아 평가 AI를 쓴 1066명 무작위 시험에서 임신율은 46.5%로, 쓰지 않은 쪽(48.2%)보다 낮았다. 전문가들은 '조금 덜한' 도구가 쌓여 결국 크게 나빠지는 '바이오크립'을 경고했다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ivf-stepb.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-12-ai-ivf-biocreep.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-11-tsmc-november-2026-revenue.md",
       "title": "TSMC 11월 매출 5619억 대만달러, 1년 새 63.5%↑ — 전달보다는 4.3% 줄었지만 1~11월 누적 45.3% 성장",
       "category": "나노·소재",

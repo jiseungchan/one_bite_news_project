@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-13-sk-hynix-malaysia-back-end.md",
+      "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 공장 — HBM은 한국·미국, 범용은 동남아로 '역할 분담'",
+      "category": "나노·소재",
+      "date": "2026-12-13",
+      "source": "서울경제 (Seoul Economic Daily)",
+      "sourceUrl": "https://en.sedaily.com/business/2026/12/11/hbm-in-korea-and-us-commodity-memory-in-southeast-asia-sk",
+      "description": "SK하이닉스 이사회가 말레이시아에 범용 메모리용 후공정 생산시설을 새로 짓기로 결정했다고 서울경제가 업계를 인용해 전했다. 패키징·테스트·모듈 조립을 한 흐름으로 처리하는 공장으로, 청주 M15X와 용인 첫 팹 가동으로 늘어날 웨이퍼 물량에 대비한 조치다. HBM 첨단 패키징은 이천·청주와 미국 인디애나를 중심으로 강화한다.",
+      "image": "https://wimg.sedaily.com/news/cms/2026/12/10/news-p.v1.20261210.a648f56601944d97bf60dfcb69538161_P2.png",
+      "imageFallback": "images/cards/2026-12-13-sk-hynix-malaysia-back-end.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-13-openai-gpt-6-3-astra.md",
+      "title": "오픈AI 'GPT-6.3 아스트라' 출시 — 최대 24시간 혼자 일하는 '지속 추론', 코딩 벤치마크 67.3%로 경쟁 모델 앞서",
+      "category": "AI",
+      "date": "2026-12-13",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218363",
+      "description": "오픈AI가 GPT-6.2 아스트라 출시 24일 만에 후속 모델 GPT-6.3 아스트라를 내놨다. 작업 시한을 정해 주면 최대 24시간 스스로 시도·검증하는 '지속 추론' 모드를 넣었고, 터미널벤치 4.1에서 67.3%로 비교 모델 중 가장 높았다. API 가격은 그대로 두고 구독자 사용 한도는 3배로 늘렸다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218363_222931_73.png",
+      "imageFallback": "images/cards/2026-12-13-openai-gpt-6-3-astra.svg",
+      "imageType": "kept"
+    },
+    {
+      "filename": "2026-12-13-nvidia-chip-ownership-anti-smuggling.md",
+      "title": "엔비디아 'AI 칩 소유권 넘기지 않겠다' — 지역 클라우드 공급 칩 정기 점검, 중국 밀반출 차단 노림수",
+      "category": "경제·주식",
+      "date": "2026-12-13",
+      "source": "Taipei Times (Reuters)",
+      "sourceUrl": "https://www.taipeitimes.com/News/biz/archives/2026/12/12/2003869311",
+      "description": "젠슨 황 엔비디아 CEO가 미 하원 정보위원회 비공개 청문회용 발언에서, 지역 클라우드 업체에 공급하는 AI 칩의 소유권을 엔비디아가 계속 갖고 정기적으로 점검하겠다고 밝혔다. 클라우드 업체가 자기 것이 아닌 시스템을 되팔 수 없게 해 중국 밀반출을 막겠다는 취지다.",
+      "image": "https://img.taipeitimes.com/images/2026/12/12/P09-261212-315.jpg",
+      "imageFallback": "images/cards/2026-12-13-nvidia-chip-ownership-anti-smuggling.svg",
+      "imageType": "kept"
+    },
+    {
+      "filename": "2026-12-13-mit-2027-not-quite-breakthroughs.md",
+      "title": "MIT 테크리뷰 '아깝게 탈락한 2027 기술 4가지' — 1년 넘게 보관한 돼지 신장, 카메라 26대 우주망원경, 화면 없는 집 전화",
+      "category": "바이오",
+      "date": "2026-12-13",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "description": "MIT 테크놀로지 리뷰가 1월 12일 발표할 '10대 혁신 기술' 목록에 아깝게 들지 못한 4가지를 소개했다. 장기 보존, ESA의 외계행성 망원경 플라토, 스마트폰을 줄이는 저기술 전화, 유인 전투기와 함께 나는 무인기 '로열 윙맨'이다. 각각 왜 탈락했는지도 함께 짚었다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/missed2a.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-13-mit-2027-not-quite-breakthroughs.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-12-us-bis-quantum-chip-export-licenses.md",
       "title": "미국, 양자컴·반도체 '병목 기술' 4가지에 전 세계 수출허가 — 극저온 냉각기·후면전력 설계 SW까지, 15일 시행",
       "category": "나노·소재",

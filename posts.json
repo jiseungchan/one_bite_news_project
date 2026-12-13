@@ -1,6 +1,30 @@
 {
   "posts": [
     {
+      "filename": "2026-12-14-trump-xi-trade-truce-doral.md",
+      "title": "트럼프 '중국과 무역 휴전 연장한다' — 1월 10일 만료 앞두고 도랄 G20서 올해 네 번째 회담, 칩 수출통제가 뇌관",
+      "category": "경제·주식",
+      "date": "2026-12-14",
+      "source": "The Korea Times (AP)",
+      "sourceUrl": "https://www.koreatimes.co.kr/world/20261211/trump-says-us-china-will-extend-trade-truce-ahead-of-xi-meeting",
+      "description": "트럼프 미국 대통령이 1월 10일 끝나는 미중 무역 휴전을 연장하겠다고 밝혔다. 시진핑 주석과는 플로리다 도랄 G20 회의 기간에 올해 네 번째 대면 회담을 연다. 미 의회의 반도체 장비 수출통제 강화안과 엔비디아 칩 밀반출 사건이 긴장 요인이며, 미 행정부의 관세안은 대만·한국산 반도체에 예외를 두는 방안을 담았다.",
+      "image": "https://newsimg.koreatimes.co.kr/2026/12/11/cc972348-129f-4986-8391-fca7651148ac.jpg",
+      "imageFallback": "images/cards/2026-12-14-trump-xi-trade-truce-doral.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-14-samsung-4q-dram-price-hike.md",
+      "title": "삼성전자, 4분기 D램 값 또 20% 올렸다 — 4분기 연속 인상, HBM·서버용이 상승 주도하고 DDR4는 하락 조짐",
+      "category": "나노·소재",
+      "date": "2026-12-14",
+      "source": "TrendForce",
+      "sourceUrl": "https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains/",
+      "description": "트렌드포스가 전자신문을 인용해 삼성전자가 4분기 D램 가격을 전 분기보다 약 20% 올렸다고 전했다. 4분기 연속 인상으로, HBM과 서버용 D램이 상승을 이끌었다. 1분기 약 100%, 2분기 30%, 3분기 20%로 인상 폭은 줄고 있지만 가격은 계속 최고치를 경신 중이며, 장비 공급난으로 메모리 부족이 2027년까지 이어질 것으로 업계 관측통은 본다.",
+      "image": "https://img.trendforce.com/blog/wp-content/uploads/2026/07/06163502/Samsung-Semiconductors-HBM4E-Shipment-of-Industry-First-Samples-624x468.jpg",
+      "imageFallback": "images/cards/2026-12-14-samsung-4q-dram-price-hike.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-14-mit-ai2027-report.md",
       "title": "'AI 2027 보고서' 18개월 뒤 돌아보니 — 기술 예측은 맞았고, 사회적 충격 예측은 크게 빗나갔다",
       "category": "AI",
@@ -10,6 +34,18 @@
       "description": "MIT 테크놀로지 리뷰가 2025년 4월 발표된 'AI 2027' 시나리오 보고서를 약 18개월 뒤 점검했다. 수익·전력·코딩·보안 같은 기술 역량 예측은 대체로 맞아떨어졌지만, 사회·경제·규제 영향 전망은 크게 빗나간 것으로 평가됐다.",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
       "imageFallback": "images/cards/2026-12-14-mit-ai2027-report.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-14-meta-brain-perception-decoder.md",
+      "title": "메타, 뇌 신호만 읽고 본 장면 30초를 되살렸다 — 영상·소리·대사를 한꺼번에 복원하는 '브레인 퍼셉션 디코더'",
+      "category": "AI",
+      "date": "2026-12-14",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218386",
+      "description": "메타가 fMRI 뇌 신호를 분석해 사람이 본 영상, 들은 소리, 대사를 최대 30초 분량으로 함께 복원하는 AI '브레인 퍼셉션 디코더'를 공개했다. 참가자 4명의 fMRI 262.5시간으로 학습했고, 비교 모델 대비 17개 지표 중 16개에서 최고 성능을 냈다. 다만 픽셀·단어 단위 정확도는 한계가 있고, 사적인 생각을 읽는 기술은 아니다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218386_222974_4159.png",
+      "imageFallback": "images/cards/2026-12-14-meta-brain-perception-decoder.svg",
       "imageType": "source"
     },
     {
@@ -34,6 +70,18 @@
       "description": "다리오 아모데이 앤스로픽 CEO가 CBS '60분' 인터뷰에서 AI의 예측 불가능성을 경고했다. 반도체·소프트웨어 업계 경영진들이 AI 복잡성을 과소평가한다고 비판했으며, 앤스로픽은 차세대 모델 사전 훈련을 최소 6주 미루는 선제적 조치를 취했다고 밝혔다.",
       "image": "https://cphoto.asiae.co.kr/listimglink/1/2026121406550944281_1797198909.jpg",
       "imageFallback": "images/cards/2026-12-14-anthropic-ceo-ai-safety.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-14-ai-labs-shared-data-suppliers.md",
+      "title": "오픈AI·구글·앤트로픽, 학습 데이터는 '같은 집'에서 산다 — 공급 관계 1950건 분석, 스케일AI·머코어가 '단일 장애점'",
+      "category": "AI",
+      "date": "2026-12-14",
+      "source": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+      "description": "1,386개 기업 사이의 공급 관계 1,950건을 분석한 연구에서 오픈AI·구글·앤트로픽이 학습 데이터 공급·가공을 같은 소수 업체에 기대고 있는 것으로 나타났다. 스케일AI와 머코어가 가장 큰 단일 장애점으로 꼽혔고, 데이터 공급망은 미국과 중국 두 진영으로 갈라져 있었다.",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_data_delivery.jpg",
+      "imageFallback": "images/cards/2026-12-14-ai-labs-shared-data-suppliers.svg",
       "imageType": "source"
     },
     {

@@ -1,6 +1,18 @@
 {
   "posts": [
     {
+      "filename": "2026-12-15-samsung-hbm-share-counterpoint.md",
+      "title": "삼성전자 HBM 점유율 35%, SK하이닉스와 격차 9%p로 — 1년여 전 49%p 벌어졌던 차이, HBM4로 한 자릿수까지 좁혔다",
+      "category": "나노·소재",
+      "date": "2026-12-15",
+      "source": "뉴스핌",
+      "sourceUrl": "https://www.newspim.com/news/view/20261214000410",
+      "description": "카운터포인트리서치에 따르면 올해 3분기 HBM 매출 점유율은 SK하이닉스 44%, 삼성전자 35%, 마이크론 21%였다. 삼성은 2분기부터 HBM4를 앞세워 21%→31%→35%로 올라섰고, 증권가에선 내년 삼성의 점유율 1위 전망도 나온다.",
+      "image": "https://img.newspim.com/news/2026/12/14/2612141029342190_494_tc.jpg",
+      "imageFallback": "images/cards/2026-12-15-samsung-hbm-share-counterpoint.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-15-mit-ai-clone-economy.md",
       "title": "AI가 의사를 인터뷰해 '클론'을 만든다 — 제약사 시장조사에 쓰이는 AI 클론 경제",
       "category": "AI",
@@ -10,6 +22,18 @@
       "description": "의사를 한 번 인터뷰해 AI 클론을 만들고, 이후 제약사가 그 클론에게 신약 관련 설문을 대신 맡기는 스타트업들이 등장했다. Brox는 최고 등급 클론 접근에 연간 200만 달러를 청구하며, 답변 일치율 87%를 주장한다.",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/medical-care2a.jpg?resize=1200,600",
       "imageFallback": "images/cards/2026-12-15-mit-ai-clone-economy.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-15-match-act-asml-allies-squeeze.md",
+      "title": "미국 'MATCH 법안'에 네덜란드·일본이 끼었다 — ASML 중국 매출 5분의 1 걸려, 네덜란드 총리는 G20서 트럼프에 삭제 요청",
+      "category": "경제·주식",
+      "date": "2026-12-15",
+      "source": "CEPA (Center for European Policy Analysis)",
+      "sourceUrl": "https://cepa.org/article/lighting-the-match-us-export-controls-squeeze-allies",
+      "description": "미 국방수권법에 들어간 MATCH 법안은 ASML·도쿄일렉트론에 중국 판매 금지와 중국 공장 정비 허가제를 요구한다. JP모건은 ASML 2028년 매출의 약 10%가 날아갈 수 있다고 봤다. 중국은 '외국법 준수 금지' 법령과 희토류로 맞설 수단을 갖고 있고, 네덜란드 총리는 마이애미 G20에서 트럼프에게 법안 삭제를 요청할 예정이다.",
+      "image": "https://cepa.org/wp-content/uploads/2026/06/2026-03-18T171634Z_1478862351_RC2Z6KAN6B22_RTRMADP_3_EUROPE-CHIPS-IMEC-2-scaled.jpg",
+      "imageFallback": "images/cards/2026-12-15-match-act-asml-allies-squeeze.svg",
       "imageType": "source"
     },
     {
@@ -35,6 +59,30 @@
       "image": "https://cdn.aitimes.com/news/photo/202612/218402_222991_4214.png",
       "imageFallback": "images/cards/2026-12-15-huawei-china-ai-10t-params.svg",
       "imageType": "source"
+    },
+    {
+      "filename": "2026-12-15-doctors-ai-clones-market-research.md",
+      "title": "의사가 시간당 500달러 받고 'AI 분신'을 만든다 — 제약사 시장조사, 진짜 의사 대신 디지털 클론에게 묻는다",
+      "category": "AI",
+      "date": "2026-12-15",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "description": "제약사가 매년 수십억 달러를 쓰는 의사 대상 시장조사를 'AI로 복제한 의사'에게 맡기는 스타트업이 늘고 있다. 브록스는 의사 1,000명 이상과 계약해 클론을 만들었고 화이자도 고객이다. 회사는 정확도 87%를 내세우지만, 컬럼비아대 연구에선 일반 AI보다 크게 낫지 않았다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-15-doctors-ai-clones-market-research.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-15-ai-jevons-paradox-token-spend.md",
+      "title": "AI 토큰은 89% 더 쓰는데 지출은 제자리 — 시타델 증권 '제번스의 역설이 AI 매출을 보장하진 않는다'",
+      "category": "AI",
+      "date": "2026-12-15",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218435",
+      "description": "시타델 증권이 기업 지출관리 플랫폼 램프 데이터를 분석한 결과, 7월 말 이후 기업의 AI 토큰 소비량은 89% 늘었지만 토큰당 가격이 47% 떨어져 전체 지출은 거의 변하지 않았다. '싸지면 더 많이 써서 매출이 커진다'는 제번스의 역설이 AI 기업 매출로 곧장 이어지지 않는다는 지적이다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218435_223042_554.png",
+      "imageFallback": "images/cards/2026-12-15-ai-jevons-paradox-token-spend.svg",
+      "imageType": "kept"
     },
     {
       "filename": "2026-12-15-ai-chip-collateral-debt.md",

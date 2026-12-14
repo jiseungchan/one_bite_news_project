@@ -5,7 +5,7 @@ category: 경제·주식
 source: "한국경제"
 sourceUrl: "https://www.hankyung.com/article/2026121492731"
 description: "FT 집계 기준 AI 반도체를 담보로 한 부채성 금융 거래가 2320억 달러에 달했다. 브로드컴·스페이스X 등 대형 거래가 전체의 61%를 차지하며, GPU 가치 하락 시 금융 연쇄 부실 가능성이 제기됐다."
-image: "https://picsum.photos/seed/2026-12-15-ai-chip-collateral-debt/800/500"
+image: "https://img.hankyung.com/photo/202612/01.46663287.1.jpg"
 reviewed: 2026-12-15
 ---
 

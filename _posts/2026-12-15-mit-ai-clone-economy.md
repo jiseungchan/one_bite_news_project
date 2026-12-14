@@ -5,7 +5,7 @@ category: AI
 source: "MIT Technology Review"
 sourceUrl: "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
 description: "의사를 한 번 인터뷰해 AI 클론을 만들고, 이후 제약사가 그 클론에게 신약 관련 설문을 대신 맡기는 스타트업들이 등장했다. Brox는 최고 등급 클론 접근에 연간 200만 달러를 청구하며, 답변 일치율 87%를 주장한다."
-image: "https://picsum.photos/seed/2026-12-15-mit-ai-clone-economy/800/500"
+image: "https://wp.technologyreview.com/wp-content/uploads/2026/12/medical-care2a.jpg?resize=1200,600"
 reviewed: 2026-12-15
 ---
 

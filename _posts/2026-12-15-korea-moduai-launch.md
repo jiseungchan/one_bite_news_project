@@ -5,7 +5,7 @@ category: AI
 source: "AI타임스"
 sourceUrl: "https://www.aitimes.com/news/articleView.html?idxno=217986"
 description: "정부와 통신 3사·카카오가 공동 출범한 국민 AI 서비스 '모두의 AI'가 2026년 12월 15일 오전 10시 정식 출시됐다. SKT '에이닷올', 카카오 '톡톡박사', KT '이음큐브' 3개 서비스가 무료로 제공되며, 해외 유료 AI 대비 90% 성능을 목표로 한다."
-image: "https://picsum.photos/seed/2026-12-15-korea-moduai-launch/800/500"
+image: "images/cards/2026-12-15-korea-moduai-launch.svg"
 reviewed: 2026-12-15
 ---
 

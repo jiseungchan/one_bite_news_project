@@ -8,17 +8,9 @@
       "source": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
       "description": "의사를 한 번 인터뷰해 AI 클론을 만들고, 이후 제약사가 그 클론에게 신약 관련 설문을 대신 맡기는 스타트업들이 등장했다. Brox는 최고 등급 클론 접근에 연간 200만 달러를 청구하며, 답변 일치율 87%를 주장한다.",
-      "image": "https://picsum.photos/seed/2026-12-15-mit-ai-clone-economy/800/500"
-    },
-    {
-      "filename": "2026-12-15-huawei-china-ai-10t-params.md",
-      "title": "화웨이 '2027년 중국 AI 모델 매개변수 10조 개 시대' — 엔비디아 없이 어센드 칩으로 간다",
-      "category": "AI",
-      "date": "2026-12-15",
-      "source": "AI타임스",
-      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218402",
-      "description": "화웨이 부사장 장시웨이가 2027년 중국 AI 모델 매개변수 규모가 1조에서 10조 개로 도약할 것이라고 전망했다. 현재 중국 최대 모델(2.8조 개)의 약 3.6배 규모로, 화웨이 어센드 칩만으로 달성하겠다는 계획이다.",
-      "image": "https://picsum.photos/seed/2026-12-15-huawei-china-ai-10t-params/800/500"
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/medical-care2a.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-15-mit-ai-clone-economy.svg",
+      "imageType": "source"
     },
     {
       "filename": "2026-12-15-korea-moduai-launch.md",
@@ -28,7 +20,21 @@
       "source": "AI타임스",
       "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=217986",
       "description": "정부와 통신 3사·카카오가 공동 출범한 국민 AI 서비스 '모두의 AI'가 2026년 12월 15일 오전 10시 정식 출시됐다. SKT '에이닷올', 카카오 '톡톡박사', KT '이음큐브' 3개 서비스가 무료로 제공되며, 해외 유료 AI 대비 90% 성능을 목표로 한다.",
-      "image": "https://picsum.photos/seed/2026-12-15-korea-moduai-launch/800/500"
+      "image": "images/cards/2026-12-15-korea-moduai-launch.svg",
+      "imageFallback": "images/cards/2026-12-15-korea-moduai-launch.svg",
+      "imageType": "card"
+    },
+    {
+      "filename": "2026-12-15-huawei-china-ai-10t-params.md",
+      "title": "화웨이 '2027년 중국 AI 모델 매개변수 10조 개 시대' — 엔비디아 없이 어센드 칩으로 간다",
+      "category": "AI",
+      "date": "2026-12-15",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218402",
+      "description": "화웨이 부사장 장시웨이가 2027년 중국 AI 모델 매개변수 규모가 1조에서 10조 개로 도약할 것이라고 전망했다. 현재 중국 최대 모델(2.8조 개)의 약 3.6배 규모로, 화웨이 어센드 칩만으로 달성하겠다는 계획이다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218402_222991_4214.png",
+      "imageFallback": "images/cards/2026-12-15-huawei-china-ai-10t-params.svg",
+      "imageType": "source"
     },
     {
       "filename": "2026-12-15-ai-chip-collateral-debt.md",
@@ -38,7 +44,9 @@
       "source": "한국경제",
       "sourceUrl": "https://www.hankyung.com/article/2026121492731",
       "description": "FT 집계 기준 AI 반도체를 담보로 한 부채성 금융 거래가 2320억 달러에 달했다. 브로드컴·스페이스X 등 대형 거래가 전체의 61%를 차지하며, GPU 가치 하락 시 금융 연쇄 부실 가능성이 제기됐다.",
-      "image": "https://picsum.photos/seed/2026-12-15-ai-chip-collateral-debt/800/500"
+      "image": "https://img.hankyung.com/photo/202612/01.46663287.1.jpg",
+      "imageFallback": "images/cards/2026-12-15-ai-chip-collateral-debt.svg",
+      "imageType": "source"
     },
     {
       "filename": "2026-12-14-trump-xi-trade-truce-doral.md",

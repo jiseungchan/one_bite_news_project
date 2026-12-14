@@ -5,7 +5,7 @@ category: AI
 source: "AI타임스"
 sourceUrl: "https://www.aitimes.com/news/articleView.html?idxno=218402"
 description: "화웨이 부사장 장시웨이가 2027년 중국 AI 모델 매개변수 규모가 1조에서 10조 개로 도약할 것이라고 전망했다. 현재 중국 최대 모델(2.8조 개)의 약 3.6배 규모로, 화웨이 어센드 칩만으로 달성하겠다는 계획이다."
-image: "https://picsum.photos/seed/2026-12-15-huawei-china-ai-10t-params/800/500"
+image: "https://cdn.aitimes.com/news/photo/202612/218402_222991_4214.png"
 reviewed: 2026-12-15
 ---
 

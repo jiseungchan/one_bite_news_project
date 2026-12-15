@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-16-openai-skydive-realtime-computer-control.md",
+      "title": "오픈AI '스카이다이브' — 말하면 AI가 마우스·키보드를 실시간으로 움직인다, 반응 속도 최대 26배",
+      "category": "AI",
+      "date": "2026-12-16",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218444",
+      "description": "오픈AI가 음성 지시를 들으며 화면을 보고 마우스·키보드를 직접 조작하는 '스카이다이브'를 공개했다. 'GPT-6.1 테라' 기반으로, 기존 컴퓨터 유즈 대비 반응 속도는 기본 17배·최고속 26배 빨라졌고 OS월드 2.1 평균 작업 시간은 약 11분에서 2분으로 줄었다. 맥OS 챗GPT 앱의 프로·비즈니스 프리미엄 사용자부터 제공된다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218444_223068_1529.png",
+      "imageFallback": "images/cards/2026-12-16-openai-skydive-realtime-computer-control.svg",
+      "imageType": "kept"
+    },
+    {
+      "filename": "2026-12-16-omdia-dram-price-decline-2028.md",
+      "title": "옴디아 '범용 D램 값, 2028년 12%·2029년 30% 떨어진다' — 2030년까지 빠듯하다는 SK하이닉스, 2028년까지라는 삼성과 엇갈린 전망",
+      "category": "나노·소재",
+      "date": "2026-12-16",
+      "source": "글로벌이코노믹",
+      "sourceUrl": "https://www.g-enews.com/article/World/2026/12/2026121521182210479a1f309431_1",
+      "description": "로이터에 따르면 시장조사업체 옴디아는 15일 서울 포럼에서 범용 D램 가격이 올해 322%, 내년 30% 오른 뒤 2028년 12%, 2029년 30% 하락할 것으로 내다봤다. AI 인프라 투자 둔화와 생산능력 확대가 이유다. 공급 부족이 2030년까지 갈 수 있다는 SK하이닉스, 2028년까지 빠듯하다는 삼성전자 전망과 엇갈린다.",
+      "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261215211854041839a1f30943117511616074.jpg",
+      "imageFallback": "images/cards/2026-12-16-omdia-dram-price-decline-2028.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-16-nvidia-halts-china-compliant-ai-chips.md",
+      "title": "엔비디아, 수출 허용된 중국용 AI 칩까지 출하 중단 — L20·RTX 프로 6000D 등 4종, 350억달러 주문 걸린 RTX 프로 5500도 취소",
+      "category": "경제·주식",
+      "date": "2026-12-16",
+      "source": "한국경제",
+      "sourceUrl": "https://www.hankyung.com/article/202612152106i",
+      "description": "로이터 보도에 따르면 엔비디아가 미국 수출 규정을 충족해 중국 판매가 허용된 L20, RTX 프로 5000, RTX 프로 6000D 등 AI 칩 4종의 출하 중단을 중국 고객에 통보했다. 바이트댄스·알리바바·텐센트가 300만장 이상, 350억달러 넘게 주문한 신제품 RTX 프로 5500의 소규모 출하도 취소했다. 중단 이유와 기간은 알려지지 않았다.",
+      "image": "https://img.hankyung.com/photo/202612/ZA.46751834.1.jpg",
+      "imageFallback": "images/cards/2026-12-16-nvidia-halts-china-compliant-ai-chips.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-16-mit-robots-learn-to-move.md",
+      "title": "AI가 로봇에게 '생각'은 가르쳤다, 이제 '몸 쓰는 법'이 남았다 — MIT 풀킷 아그라왈 '모방 학습은 80%에서 멈췄고, 시뮬레이션 연습은 98%까지 갔다'",
+      "category": "AI",
+      "date": "2026-12-16",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "description": "MIT 컴퓨터과학·인공지능연구소(CSAIL)의 풀킷 아그라왈 교수는 MIT 테크리뷰 기고에서, 프런티어 모델 덕에 로봇의 '계획'은 좋아졌지만 '실행'은 로봇 자기 몸으로 연습해야만 는다고 주장했다. 그의 연구실 실험에서 모방 학습은 시연 10만 번에도 성공률 약 80%에 머물렀고, 시뮬레이션 강화학습은 시연 50번에서 출발해 98%에 이르렀다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-16-mit-robots-learn-to-move.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-15-samsung-hbm-share-counterpoint.md",
       "title": "삼성전자 HBM 점유율 35%, SK하이닉스와 격차 9%p로 — 1년여 전 49%p 벌어졌던 차이, HBM4로 한 자릿수까지 좁혔다",
       "category": "나노·소재",

@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-17-mit-bots-outnumber-humans-cloudflare.md",
+      "title": "인터넷에서 봇이 사람을 처음 앞질렀다 — 클라우드플레어 연례 보고서 'AI 학습용 봇이 검색 크롤러를 따라잡는 중'",
+      "category": "AI",
+      "date": "2026-12-17",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "description": "전 세계 인터넷 트래픽의 20%를 처리하는 클라우드플레어의 연례 보고서에 따르면, 올해 처음으로 봇 트래픽이 사람을 앞질렀다. 웹 요청 5건 중 약 3건이 봇이고, 구글 크롤러 비중은 1월 37%에서 11월 26%로 줄어든 반면 오픈AI·애플 트래픽은 크게 늘었다. AI 학습용 봇이 검색 크롤러를 거의 따라잡았다는 분석이다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-17-mit-bots-outnumber-humans-cloudflare.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-17-google-gemini-titanium-cybersecurity-model.md",
+      "title": "구글 사이버 보안 전용 '제미나이 티타늄' — 크로미엄서 몰랐던 취약점 140개 찾고, 해킹 검증 성공률 63.5%로 경쟁 모델 앞서",
+      "category": "AI",
+      "date": "2026-12-17",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218530",
+      "description": "구글 딥마인드가 사이버 보안 특화 모델 '제미나이 티타늄'을 내놨다. 크롬 취약점 실제 악용 평가에서 63.5%로 GPT-6.2 아스트라(40.4%)·클로드 미소스 5.2(36.5%)를 앞섰고, 크로미엄에서 알려지지 않은 취약점 140개를 찾았다. 일반 공개 없이 심사를 통과한 핵심 인프라 기관·우방국 정부 등에만 제공한다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218530_223186_4121.jpeg",
+      "imageFallback": "images/cards/2026-12-17-google-gemini-titanium-cybersecurity-model.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-17-trump-xi-doral-dinner-chip-exports.md",
+      "title": "트럼프 '중국에 칩 더 수출할 수 있다' — 시진핑과 도럴 만찬 뒤 중국 측 발표, 반도체 '호혜 협력'도 약속",
+      "category": "경제·주식",
+      "date": "2026-12-17",
+      "source": "ABC News (Australia)",
+      "sourceUrl": "https://abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932",
+      "description": "G20 정상회의를 마치며 열린 트럼프-시진핑 비공개 만찬에서 트럼프 대통령이 중국에 반도체를 더 수출할 의향을 밝혔다고 중국 외교부가 전했다. 양측은 반도체 분야 '호혜 협력'도 약속했지만 백악관 공식 발표는 없었고, 전문가들은 성과가 '역사적으로 미미하다'고 평가했다.",
+      "image": "https://live-production.wcms.abc-cdn.net.au/d3d7a404c3c8d58d5b2551ff3e716847?impolicy=wcms_watermark_news&cropH=2101&cropW=3736&xPos=632&yPos=226&width=862&height=485&imformat=generic",
+      "imageFallback": "images/cards/2026-12-17-trump-xi-doral-dinner-chip-exports.svg",
+      "imageType": "kept"
+    },
+    {
+      "filename": "2026-12-17-tsmc-longtan-phase3-interest.md",
+      "title": "TSMC, 3년 전 접었던 룽탄으로 돌아오나 — 대만 국가과학기술위 '3단계 부지에 분명한 관심', 1나노급 클러스터 가능성",
+      "category": "나노·소재",
+      "date": "2026-12-17",
+      "source": "Taipei Times",
+      "sourceUrl": "https://taipeitimes.com/News/biz/archives/2026/12/15/2003869466",
+      "description": "대만 국가과학기술위원회(NSTC) 우청원 주임위원이 TSMC가 타오위안 룽탄 과학단지 3단계 부지에 '분명한' 관심을 보였다고 밝혔다. 행정원이 단지를 104.65헥타르 넓히는 확장안을 승인한 뒤 나온 발언이다. TSMC는 2023년 10월 주민 반대로 룽탄 계획을 철회했었다.",
+      "image": "https://img.taipeitimes.com/images/2026/12/15/P09-261215-012.jpg",
+      "imageFallback": "images/cards/2026-12-17-tsmc-longtan-phase3-interest.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-16-openai-skydive-realtime-computer-control.md",
       "title": "오픈AI '스카이다이브' — 말하면 AI가 마우스·키보드를 실시간으로 움직인다, 반응 속도 최대 26배",
       "category": "AI",

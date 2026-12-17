@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-18-us-states-sue-ai-companies-frontier-safety.md",
+      "title": "미국 4개 주, 고위험 AI 개발 금지 소송 — OpenAI·Anthropic·Google에 '독립 안전 평가 없이 개발 멈춰라'",
+      "category": "AI",
+      "date": "2026-12-18",
+      "source": "CBS News",
+      "sourceUrl": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+      "description": "로드아일랜드·켄터키·뉴멕시코·뉴햄프셔 4개 주가 OpenAI·Anthropic·Meta·Google·SpaceX와 중국 AI 기업 4곳을 상대로 소송을 냈다. '독립 안전 평가 없이 고위험 AI를 계속 개발하는 행위를 금지해달라'는 가처분 신청이 핵심이다.",
+      "image": "",
+      "imageFallback": "images/cards/2026-12-18-us-states-sue-ai-companies-frontier-safety.svg",
+      "imageType": "fallback"
+    },
+    {
+      "filename": "2026-12-18-naver-bird-ai-agent-launch.md",
+      "title": "네이버, AI 에이전트 '버드' 출시 — 예약·결제·쇼핑, 처리 속도 최대 8배 빠르다",
+      "category": "AI",
+      "date": "2026-12-18",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218501",
+      "description": "네이버가 개인 맞춤형 AI 에이전트 앱 '버드(Bird)'를 12월 16일 출시했다. 쇼핑·예약·지도·캘린더·메일 등 네이버 서비스와 자체 API로 연동해 일부 작업에서 경쟁 에이전트보다 최대 8배 빠른 처리 속도를 주장하고 있다.",
+      "image": "",
+      "imageFallback": "images/cards/2026-12-18-naver-bird-ai-agent-launch.svg",
+      "imageType": "fallback"
+    },
+    {
+      "filename": "2026-12-18-snu-astra-weather-ai-forecast-90pct.md",
+      "title": "서울대, AI 기상예측 모델 '아스트라 웨더' 개발 — 구글 딥마인드 성능에 연산자원 10분의 1",
+      "category": "AI",
+      "date": "2026-12-18",
+      "source": "뉴스1",
+      "sourceUrl": "https://www.news1.kr/it-science/general-science/6388450",
+      "description": "서울대 홍영준 교수 연구팀이 AI 전지구 확률예보 모델 '아스트라 웨더(Astra Weather)'를 개발했다. 구글 딥마인드의 젠캐스트(GenCast)와 대등한 기상예측 성능을 내면서 학습 연산자원은 약 90% 줄였다.",
+      "image": "",
+      "imageFallback": "images/cards/2026-12-18-snu-astra-weather-ai-forecast-90pct.svg",
+      "imageType": "fallback"
+    },
+    {
+      "filename": "2026-12-18-micron-apple-8b-memory-deal-semis.md",
+      "title": "마이크론·애플, 85억달러 메모리 동맹 — 미국산 LPDDR5X 2028년 첫 생산, 반도체주 동반 급등",
+      "category": "경제·주식",
+      "date": "2026-12-18",
+      "source": "뉴스핌",
+      "sourceUrl": "https://www.newspim.com/news/view/20261216001237",
+      "description": "애플이 마이크론과 약 85억달러 규모의 메모리 공급 계약을 맺었다. 버지니아주 매너서스 공장에서 미국산 LPDDR5X를 2028년부터 처음 생산한다. 계약 발표 이후 필라델피아 반도체 지수(SOX)는 5.99% 오르고, 대만 가권 지수도 5.56% 급등했다.",
+      "image": "",
+      "imageFallback": "images/cards/2026-12-18-micron-apple-8b-memory-deal-semis.svg",
+      "imageType": "fallback"
+    },
+    {
       "filename": "2026-12-17-tsmc-longtan-phase3-interest.md",
       "title": "TSMC, 3년 전 접었던 룽탄으로 돌아오나 — 대만 국가과학기술위 '3단계 부지에 분명한 관심', 1나노급 클러스터 가능성",
       "category": "나노·소재",

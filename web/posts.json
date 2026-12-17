@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-18-mit-ten-charts-ai-2026.md",
+      "title": "MIT 테크리뷰가 그래프 10개로 정리한 2026년 AI — 학습 컴퓨팅은 해마다 5배, 중국은 3~6개월 차이로 추격, 미국인 72% '너무 빠르다'",
+      "category": "AI",
+      "date": "2026-12-18",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "description": "MIT 테크놀로지 리뷰가 그래프 10개로 2026년 AI를 정리했다. 최첨단 모델 학습 컴퓨팅은 2020년 이후 매년 5배씩 늘었지만 규모 확장의 효과는 줄어드는 모양새이고, 중국 공개 모델은 미국과 3~6개월 차이까지 따라왔다. AI가 스스로를 개선하고 수학 난제에 도전하는 동안 사이버 공격·데이터센터 반발·규제 논의도 함께 커졌다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-18-mit-ten-charts-ai-2026.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-18-micron-fq1-2027-record-results.md",
+      "title": "Micron 분기 매출 636억달러, 1년 새 4.7배 — 매출총이익률 86.7%, 다음 분기도 680억달러 '또 최고' 전망",
+      "category": "나노·소재",
+      "date": "2026-12-18",
+      "source": "Micron Technology (SEC 8-K 실적 보도자료)",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+      "description": "미국 메모리 반도체 기업 마이크론이 2027 회계연도 1분기(12월 3일 마감) 매출 636억1300만달러로 사상 최대 실적을 냈다. 1년 전 136억4300만달러의 4.7배다. 매출총이익률은 86.7%, 순이익은 472억1100만달러였고, 다음 분기 매출은 680억달러(±15억달러)로 또 최고치를 예고했다.",
+      "image": "images/cards/2026-12-18-micron-fq1-2027-record-results.svg",
+      "imageFallback": "images/cards/2026-12-18-micron-fq1-2027-record-results.svg",
+      "imageType": "card"
+    },
+    {
+      "filename": "2026-12-18-lutnick-senate-nvidia-chip-exports.md",
+      "title": "러트닉 미 상무장관, 엔비디아 칩 '중국 우회 수출' 의혹으로 상원 청문대에 — '경고 무시했다'는 의회, '바이든 규칙 탓'이라는 장관",
+      "category": "경제·주식",
+      "date": "2026-12-18",
+      "source": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports",
+      "description": "하워드 러트닉 미 상무장관이 17일(현지시간) 상원 은행위원회 청문회 단독 증인으로 불려 나왔다. 첨단 AI 칩이 말레이시아·싱가포르 등 제3국을 거쳐 중국으로 흘러간다는 경고를 상무부가 외면했다는 의혹 때문이다. 싱가포르 클라우드 업체 메가스피드는 2024년부터 조사를 받았지만 11월 23일에야 수출 블랙리스트에 올랐다.",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b22a7fd25728-1797433341.jpg?resize=1920%2C1440",
+      "imageFallback": "images/cards/2026-12-18-lutnick-senate-nvidia-chip-exports.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-18-ai-astra-elliptic-curve-attack.md",
+      "title": "중국 연구원, GPT-6.3 아스트라로 타원곡선 암호 새 공격법 찾았다 — 아직 실제 해독 수준은 아니지만 '암호 전환 서둘러야'",
+      "category": "AI",
+      "date": "2026-12-18",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218549",
+      "description": "칭화대 박사후연구원 장카이이가 오픈AI 'GPT-6.3 아스트라'와 코덱스로 타원곡선 이산로그 문제의 새 알고리즘을 찾았다고 파이낸셜타임스가 보도했다. 256비트 암호에는 기존 방법보다 연산이 더 필요해 당장 위협은 아니고 동료 검토도 거치지 않았지만, 공개 모델로 개인이 얻은 결과라는 점에서 양자내성암호 전환 논의에 불을 붙였다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218549_223209_313.jpg",
+      "imageFallback": "images/cards/2026-12-18-ai-astra-elliptic-curve-attack.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-17-tsmc-longtan-phase3-interest.md",
       "title": "TSMC, 3년 전 접었던 룽탄으로 돌아오나 — 대만 국가과학기술위 '3단계 부지에 분명한 관심', 1나노급 클러스터 가능성",
       "category": "나노·소재",

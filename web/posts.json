@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-19-thinking-machines-inkling-interaction.md",
+      "title": "싱킹머신즈 '잉클링 인터랙션' — 대화하면서 검색·차트·웹페이지를 동시에, 끼어들 때와 기다릴 때를 AI가 판단한다",
+      "category": "AI",
+      "date": "2026-12-19",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218626",
+      "description": "미라 무라티의 싱킹머신즈가 실시간 대화를 이어가면서 웹 검색·도구 호출·콘텐츠 제작을 동시에 처리하는 AI '잉클링 인터랙션'을 공개했다. 사용자의 말과 행동을 보고 언제 개입할지 스스로 정하며, 첫 응답은 약 0.5초 만에 시작한다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218626_223304_1234.png",
+      "imageFallback": "images/cards/2026-12-19-thinking-machines-inkling-interaction.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-19-samsung-texas-133b-three-fabs.md",
+      "title": "삼성전자, 텍사스 투자 1330억달러로 — 테일러에 2나노 이하 팹 3개 추가, 메모리 대신 'HBM 베이스 다이' 만드는 파운드리",
+      "category": "나노·소재",
+      "date": "2026-12-19",
+      "source": "The Korea Times",
+      "sourceUrl": "https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil",
+      "description": "삼성전자가 미국 텍사스에 960억달러를 추가 투자해 총 투자 계획을 1330억달러로 늘렸다. 750억달러로 테일러에 2나노 이하 로직 팹 3개를 더 짓는다. 반도체 관세 압박과 연말 만료되는 미국 투자세액공제, 한미 정상회담을 앞둔 시점이 겹쳤다.",
+      "image": "https://newsimg.koreatimes.co.kr/2026/12/17/18e53d7e-225d-4fef-9a9c-db8265268a4d.jpg",
+      "imageFallback": "images/cards/2026-12-19-samsung-texas-133b-three-fabs.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-19-japan-taiwan-efa-chip-supply-chain-korea.md",
+      "title": "일본·대만 경제협력 틀 서명 — 소재의 일본과 파운드리의 대만이 손잡을 때, 메모리만 강한 한국의 숙제",
+      "category": "나노·소재",
+      "date": "2026-12-19",
+      "source": "IntelliNews",
+      "sourceUrl": "https://www.intellinews.com/japan-taiwan-pact-sharpens-the-chip-supply-chain-contest-for-south-korea/",
+      "description": "일본과 대만이 16일 도쿄에서 반도체·AI·공급망을 축으로 한 경제협력 틀(EFA)에 서명했다. 관세를 깎지는 않지만 상시 협의 채널을 만든다. 세계 소재·장비 강국 일본과 파운드리 점유율 72.5%의 대만이 가까워지면서, 한국 반도체가 받을 영향을 인텔리뉴스가 짚었다.",
+      "image": "https://www.intellinews.com/wp-content/uploads/2026/12/Albert-Stoynov-Unsplash-2-1024x640.webp",
+      "imageFallback": "images/cards/2026-12-19-japan-taiwan-efa-chip-supply-chain-korea.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-19-data-center-methane-reciprocating-engines.md",
+      "title": "AI 데이터센터의 '자체 발전소'가 메탄을 흘린다 — 왕복동 엔진 데이터센터는 메가와트시당 온실가스 최대 70% 더, 한 시나리오에선 연 3억8000만톤",
+      "category": "AI",
+      "date": "2026-12-19",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "description": "전력망 연결을 기다릴 수 없는 AI 데이터센터들이 현장에 가스 왕복동 엔진을 깔고 있다. 이 엔진은 태우지 못한 메탄을 흘려보내, 이런 데이터센터는 미국 평균 전력망을 쓸 때보다 메가와트시당 온실가스를 70% 더 낼 수 있다는 분석이 나왔다. MIT 테크리뷰가 클린뷰 집계와 기후과학자 분석을 바탕으로 '메탄 계산서'를 짚었다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/h_16495910.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-19-data-center-methane-reciprocating-engines.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-18-us-states-sue-ai-companies-frontier-safety.md",
       "title": "미국 4개 주, 고위험 AI 개발 금지 소송 — OpenAI·Anthropic·Google에 '독립 안전 평가 없이 개발 멈춰라'",
       "category": "AI",

@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-20-us-entity-list-51-chip-cloud.md",
+      "title": "미국, 반도체·클라우드 51곳 블랙리스트에 — 엔비디아 파트너였던 데이터센터까지, 한국 등 12개국 걸쳐 '러트닉 청문회' 하루 뒤",
+      "category": "경제·주식",
+      "date": "2026-12-20",
+      "source": "Business Standard (PTI)",
+      "sourceUrl": "https://www.business-standard.com/world-news/us-blacklists-51-entities-linked-to-semiconductor-cloud-computing-sectors-126121901004_1.html",
+      "description": "미 상무부가 반도체·클라우드 분야를 중심으로 기업과 개인 51곳을 거래 제한 명단에 올렸다. 한국·대만·일본 등 12개국 주소지가 포함됐고, 엔비디아의 주요 클라우드 파트너였던 데이터센터 업체 자회사도 들어갔다.",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-08/02/thumb/fitandfill/1200X628/1785692083-5844.jpg",
+      "imageFallback": "images/cards/2026-12-20-us-entity-list-51-chip-cloud.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-20-openai-codex-research-decisions-oversight.md",
+      "title": "AI 에이전트가 연구 설계 결정을 4월보다 16배 더 내렸다 — 오픈AI 내부 조사 '중요한 결정일수록 연구자는 절반만 맞혔다'",
+      "category": "AI",
+      "date": "2026-12-20",
+      "source": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+      "description": "오픈AI가 자사 연구팀을 조사한 결과, 코딩 에이전트 코덱스가 11월에 내린 연구 설계 결정은 4월의 16배였다. 연구자 94명에게 자기 세션에서 어떤 결정이 내려졌는지 물었더니 가장 중요한 결정에서도 정답률은 51%에 그쳤다.",
+      "image": "images/cards/2026-12-20-openai-codex-research-decisions-oversight.svg",
+      "imageFallback": "images/cards/2026-12-20-openai-codex-research-decisions-oversight.svg",
+      "imageType": "card"
+    },
+    {
+      "filename": "2026-12-20-musk-grok-49-looped-transformer.md",
+      "title": "머스크, 그록 4.9에 '루프 트랜스포머' — 매개변수는 6%만 늘리고 같은 층을 여러 번 돌려 추론력 끌어올린다",
+      "category": "AI",
+      "date": "2026-12-20",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218647",
+      "description": "일론 머스크가 다음 주 그록 4.8, 3~4주 뒤 루프 트랜스포머를 적용한 그록 4.9(1조8000억 매개변수)를 내놓겠다고 밝혔다. 24일에는 그 두 배인 3조6000억 매개변수 모델 학습을 시작한다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218647_223341_22.png",
+      "imageFallback": "images/cards/2026-12-20-musk-grok-49-looped-transformer.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-20-memory-peak-30-years-warning.md",
+      "title": "18만전자 다시 보려면 30년' — SK하이닉스 연구원 출신 애널리스트의 메모리 고점론, '값을 올린 건 AI 수요보다 감산",
+      "category": "경제·주식",
+      "date": "2026-12-20",
+      "source": "한국경제",
+      "sourceUrl": "https://www.hankyung.com/article/2026121904797",
+      "description": "이주완 인더스트리 애널리스트는 메모리 가격이 내년 1분기께 정점을 찍고, 하락 전환 뒤 1년 안에 50%, 2년 안에 80% 떨어질 수 있다고 봤다. 최근 급등은 AI 수요보다 4년간 30~40% 감산의 결과라는 주장이다.",
+      "image": "https://img.hankyung.com/photo/202612/01.46797089.1.jpg",
+      "imageFallback": "images/cards/2026-12-20-memory-peak-30-years-warning.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-19-thinking-machines-inkling-interaction.md",
       "title": "싱킹머신즈 '잉클링 인터랙션' — 대화하면서 검색·차트·웹페이지를 동시에, 끼어들 때와 기다릴 때를 AI가 판단한다",
       "category": "AI",

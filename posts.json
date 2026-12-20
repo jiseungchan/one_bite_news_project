@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-21-us-senate-passes-chip-export-control-package.md",
+      "title": "미 상원, 대중 AI칩·장비 수출통제 법안 패키지 만장일치 통과 — 동맹국 장비까지 묶는 '매치법' 포함, 다음 관문은 하원",
+      "category": "경제·주식",
+      "date": "2026-12-21",
+      "source": "헤럴드경제",
+      "sourceUrl": "https://biz.heraldcorp.com/article/10975310",
+      "description": "미국 상원이 첨단 AI 칩과 반도체 장비의 대중국 수출통제를 강화하는 법안 패키지를 만장일치로 통과시켰다. 동맹국에도 미국 수준의 장비 통제를 요구하는 내용이 담겨 한국 소부장 업체와 삼성전자·SK하이닉스 중국 공장도 영향권에 들었다.",
+      "image": "images/cards/2026-12-21-us-senate-passes-chip-export-control-package.svg",
+      "imageFallback": "images/cards/2026-12-21-us-senate-passes-chip-export-control-package.svg",
+      "imageType": "card"
+    },
+    {
+      "filename": "2026-12-21-trump-taiwan-chips-made-in-china-tsmc.md",
+      "title": "트럼프 '대만 칩은 중국산' 한마디에 대만 '대만은 대만' 반박 — TSMC 사흘 새 11.9% 오른 직후, 미 관계자는 '칩 수출 정책 변화 없다'",
+      "category": "나노·소재",
+      "date": "2026-12-21",
+      "source": "24/7 Wall St.",
+      "sourceUrl": "https://247wallst.com/investing/2026/12/20/trump-calls-tsmcs-taiwan-chips-made-in-china/",
+      "description": "트럼프 대통령이 18일 이재명 대통령과의 마러라고 회담을 시작하며 대만산 칩을 '중국에서 만든다'고 말했다. 대만 외교부는 '잘못된 서사'라고 반박했고, 익명의 미 관계자는 칩 수출 정책에는 변화가 없다고 밝혔다.",
+      "image": "images/cards/2026-12-21-trump-taiwan-chips-made-in-china-tsmc.svg",
+      "imageFallback": "images/cards/2026-12-21-trump-taiwan-chips-made-in-china-tsmc.svg",
+      "imageType": "card"
+    },
+    {
+      "filename": "2026-12-21-china-world-ai-cooperation-organization-launch.md",
+      "title": "중국 주도 '세계 AI 협력기구' 상하이서 공식 가동 — 창립 29개국에 서방은 한 곳도 없다, 회원국에 AI 모델 훈련·언어 데이터·오픈소스 지원 약속",
+      "category": "AI",
+      "date": "2026-12-21",
+      "source": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+      "description": "중국이 주도해 만든 '세계 AI 협력기구'가 12월 19일 상하이에서 첫 이사회를 열고 공식 활동을 시작했다. 중국은 회원국이 자체 대형 AI 모델을 훈련·배치하도록 돕고 언어 데이터베이스와 공동 오픈소스 생태계를 만들겠다고 약속했다.",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/08/china_flag_visual-1.png",
+      "imageFallback": "images/cards/2026-12-21-china-world-ai-cooperation-organization-launch.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-21-anthropic-limits-claude-ai-research.md",
+      "title": "앤트로픽, 외부용 클로드로는 'AI를 만드는 연구' 막는다 — 사전학습·아키텍처 연구 차단, 자체 연구 모델은 예외라 머스크·허깅페이스 반발",
+      "category": "AI",
+      "date": "2026-12-21",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218649",
+      "description": "앤트로픽이 다음 '클로드 오퍼스'부터 외부 개발자가 LLM 사전학습·토크나이저·모델 구조·최적화 알고리즘 연구에 클로드를 쓰지 못하게 막기로 했다. 자체 연구 모델에는 같은 제한을 두지 않아 기술 독점 논란이 일었다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218649_223343_2557.jpg",
+      "imageFallback": "images/cards/2026-12-21-anthropic-limits-claude-ai-research.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-20-us-entity-list-51-chip-cloud.md",
       "title": "미국, 반도체·클라우드 51곳 블랙리스트에 — 엔비디아 파트너였던 데이터센터까지, 한국 등 12개국 걸쳐 '러트닉 청문회' 하루 뒤",
       "category": "경제·주식",

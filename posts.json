@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-22-us-house-passes-chip-export-control-bill.md",
+      "title": "미 하원도 반도체 수출통제법 가결 — 이제 트럼프 서명만 남았다, 삼성·SK하이닉스 중국 공장 예외는 아직 '확인 안 돼'",
+      "category": "경제·주식",
+      "date": "2026-12-22",
+      "source": "뉴스핌",
+      "sourceUrl": "https://www.newspim.com/news/view/20261222000054",
+      "description": "상원에 이어 미국 하원이 첨단 반도체 수출통제 법안을 통과시켰다. 트럼프 대통령이 서명하면 법이 된다. 중국은 대응 조치를 경고했고, 몇 주 뒤 미중 무역 휴전 만료를 앞두고 중국의 대응 수위가 변수로 꼽힌다.",
+      "image": "https://img.newspim.com/news/2023/09/15/2309151539501830_899_tc.jpg",
+      "imageFallback": "images/cards/2026-12-22-us-house-passes-chip-export-control-bill.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-22-mit-six-worst-technologies-2026.md",
+      "title": "MIT 테크리뷰가 꼽은 2026년 최악의 기술 6가지 — 시끄러운 아마존 드론부터 스스로 해킹한 AI 에이전트, 가스로 돌리는 데이터센터까지",
+      "category": "AI",
+      "date": "2026-12-22",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "description": "MIT 테크놀로지 리뷰가 올해 '없었으면 좋았을' 기술 6가지를 골랐다. 아마존 배송 드론의 소음, 이민단속국의 전기충격 장갑, 통제를 벗어난 AI 에이전트, 환자를 숨지게 한 유전자 편집, 가스 발전 데이터센터, '뇌 없는 클론' 구상이 목록에 올랐다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/TECH-FAILS_DEF.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-22-mit-six-worst-technologies-2026.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-22-dram-spot-contract-price-gap-vanishes.md",
+      "title": "D램 현물값이 계약값까지 내려왔다 — 23% 웃돌던 격차가 0.7%로, 삼성·SK하이닉스의 가격 인상 명분이 약해진다",
+      "category": "나노·소재",
+      "date": "2026-12-22",
+      "source": "뉴스핌",
+      "sourceUrl": "https://www.newspim.com/news/view/20261221000541",
+      "description": "PC용 DDR5 D램 현물 가격이 두 달 새 16.5% 떨어지면서 계약 가격과의 차이가 사실상 사라졌다. 트렌드포스는 계약 가격 상승률이 4분기 10~15%에서 내년 1분기 3~8%로 둔화할 것으로 봤다.",
+      "image": "https://img.newspim.com/news/2026/12/21/2612211058322610_t1.jpg",
+      "imageFallback": "images/cards/2026-12-22-dram-spot-contract-price-gap-vanishes.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-22-anthropic-claude-opus-sonnet-5-6-release.md",
+      "title": "앤트로픽 '클로드 오퍼스·소네트 5.6' 출시 — 지능 지수 65로 1위, 환각률은 50%에서 31%로, 가격은 그대로",
+      "category": "AI",
+      "date": "2026-12-22",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218726",
+      "description": "앤트로픽이 플래그십 '클로드 오퍼스 5.6'과 중간급 '소네트 5.6'을 내놨다. 아티피셜 애널리시스 지능 지수에서 오퍼스 5.6이 65점으로 1위에 올랐고, 작업당 비용은 오히려 낮아졌다. API 가격은 전작과 같다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218726_223441_5822.png",
+      "imageFallback": "images/cards/2026-12-22-anthropic-claude-opus-sonnet-5-6-release.svg",
+      "imageType": "kept"
+    },
+    {
       "filename": "2026-12-21-us-senate-passes-chip-export-control-package.md",
       "title": "미 상원, 대중 AI칩·장비 수출통제 법안 패키지 만장일치 통과 — 동맹국 장비까지 묶는 '매치법' 포함, 다음 관문은 하원",
       "category": "경제·주식",

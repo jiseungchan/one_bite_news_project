@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-23-trump-chip-export-bill-pocket-veto.md",
+      "title": "수출통제법 서명 앞둔 트럼프의 침묵 — 상원 만장일치·하원 331대 0, 거부권은 뒤집힐 공산 크고 남은 변수는 '주머니 거부권'",
+      "category": "경제·주식",
+      "date": "2026-12-23",
+      "source": "파이낸셜뉴스",
+      "sourceUrl": "https://www.fnnews.com/news/202612230321049270",
+      "description": "상·하원을 통과한 '2026 수출통제 현대화법'을 두고 트럼프 대통령이 침묵하고 있다. 서명하면 중국 협상과 빅테크 실적에 부담, 거부하면 의회가 뒤집을 가능성이 높다. 연말 휴회를 이용한 '주머니 거부권'이 마지막 변수로 꼽힌다.",
+      "image": "https://image.fnnews.com/resource/media/image/2026/12/22/202612220605027911_e.jpg",
+      "imageFallback": "images/cards/2026-12-23-trump-chip-export-bill-pocket-veto.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-23-openai-gpt-6-2-cyber.md",
+      "title": "오픈AI, 보안 전용 'GPT-6.2 사이버' 공개 — 해킹 검증 벤치마크 82.7%로 구글(63.5%)·앤트로픽(36.5%) 앞서, 검증된 전문가에게만 연다",
+      "category": "AI",
+      "date": "2026-12-23",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218734",
+      "description": "오픈AI가 소프트웨어 취약점을 찾고 고치고 검증하는 과정을 스스로 수행하는 보안 특화 모델 'GPT-6.2 사이버'를 공개했다. 소스 코드 없는 펌웨어까지 분석하며, 검증된 보안 전문가와 기업에만 제한적으로 제공한다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218734_223455_4736.png",
+      "imageFallback": "images/cards/2026-12-23-openai-gpt-6-2-cyber.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-23-mit-ai-in-science-five-questions.md",
+      "title": "AI가 과학을 하면 과학자는 무엇을 하나 — MIT 테크리뷰의 5가지 질문, AI 쓰는 연구자는 논문 3배·인용 5배, 동료와의 교류는 22% 줄었다",
+      "category": "AI",
+      "date": "2026-12-23",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "description": "AI가 가설을 세우고 실험을 설계하는 시대, MIT 테크리뷰가 과학자의 역할·주니어 연구자·연구 격차·AI 저질 논문·과학의 목적이라는 다섯 질문을 던졌다. 4,100만 편 논문 분석에서 AI 사용자는 논문 3배, 인용 5배를 얻었지만 연구 범위는 좁아졌다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Spot-2a-thumb.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-23-mit-ai-in-science-five-questions.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-23-china-summons-cxmt-ymtc-export-curbs.md",
+      "title": "중국, 자국 메모리 1·2위 CXMT·YMTC 불러 'DUV 장비 재고' 점검 — 미 의회 수출통제법 통과 뒤 대응책 검토, 동맹국 장비 유지보수까지 막힐까",
+      "category": "나노·소재",
+      "date": "2026-12-23",
+      "source": "서울경제 (Seoul Economic Daily)",
+      "sourceUrl": "https://en.sedaily.com/world/2026/12/22/china-summons-top-two-memory-chipmakers-over-us-export-curbs",
+      "description": "중국 국가발전개혁위원회가 D램 업체 CXMT와 낸드 업체 YMTC를 불러 DUV 노광장비와 핵심 부품 재고를 보고받았다. 미 하원이 331대 0으로 통과시킨 수출통제법이 동맹국 장비까지 묶을 수 있어서다. CXMT 주가는 3.1% 내렸다.",
+      "image": "https://wimg.sedaily.com/news/cms/2026/12/22/rcv.YNA.20260728.PAF20260728123901009_P1.jpg",
+      "imageFallback": "images/cards/2026-12-23-china-summons-cxmt-ymtc-export-curbs.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-22-us-house-passes-chip-export-control-bill.md",
       "title": "미 하원도 반도체 수출통제법 가결 — 이제 트럼프 서명만 남았다, 삼성·SK하이닉스 중국 공장 예외는 아직 '확인 안 돼'",
       "category": "경제·주식",

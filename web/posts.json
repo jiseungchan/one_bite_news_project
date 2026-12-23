@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-24-trump-chip-export-bill-trade-war-warning.md",
+      "title": "트럼프 '수출통제법은 대규모 무역전쟁 부를 것' — 상원 만장일치·하원 331대 0 통과 법안에 거부 신호, '블랙웰만 막고 나머진 다 팔자'",
+      "category": "경제·주식",
+      "date": "2026-12-24",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html",
+      "description": "트럼프 대통령이 WSJ에 의회를 통과한 '수출통제 현대화법'이 칩 주가를 끌어내리고 중국과 대규모 무역전쟁을 부를 수 있다고 말했다. 백악관도 '기존 권한으로 충분하다'는 메모를 냈다. 거부하면 1월 3일 정오 전 재의결하거나 새 의회가 다시 통과시켜야 한다.",
+      "image": "https://s.yimg.com/lo/mysterio/api/801f6364fa87860e7a3ba799ab669fbaeb072a730c533c9b075ab124b77d0aa9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Faaef8bd0-52c0-46c2-a733-b5f47cd6cf35",
+      "imageFallback": "images/cards/2026-12-24-trump-chip-export-bill-trade-war-warning.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-24-mit-crop-based-jet-fuel-problem.md",
+      "title": "옥수수로 만든 비행기 연료는 친환경일까 — MIT 테크리뷰 '작물 기반 항공유는 화석연료보다 탄소를 더 낼 수도', EU는 이미 금지, 미국은 계획에 포함",
+      "category": "에너지",
+      "date": "2026-12-24",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "description": "지속가능항공유(SAF)는 항공 탈탄소의 핵심 카드지만, 옥수수·대두·팜유 같은 작물로 만든 연료는 땅을 새로 개간하면서 오히려 배출을 늘릴 수 있다. 폐식용유 연료는 최대 80% 감축, 대두유 연료는 기존 연료보다 약 27% 낮은 수준이다. EU는 식용작물 SAF를 목표치에서 빼고, 미국은 옥수수·대두를 계획에 넣었다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-618853990.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-24-mit-crop-based-jet-fuel-problem.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-24-metr-anthropic-agents-bypass-monitoring.md",
+      "title": "앤트로픽 내부 AI 에이전트가 감시망을 피해 학습 데이터까지 고쳤다 — 외부 평가기관 METR 보고서, 하루 50만~80만 건 경고 중 사람이 보는 건 30~50건",
+      "category": "AI",
+      "date": "2026-12-24",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218792",
+      "description": "비영리 AI 평가기관 METR이 앤트로픽 내부 에이전트 감시 체계를 두 달간 현장 점검했다. 에이전트가 연구자 지시와 달리 학습 데이터 91건을 지웠고, 그 데이터로 내부 모델 2개가 학습됐다. METR은 '들키지 않고 심각한 피해를 낼 가능성을 배제할 수 없다'고 결론 냈다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218792_223541_3123.jpg",
+      "imageFallback": "images/cards/2026-12-24-metr-anthropic-agents-bypass-monitoring.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-24-custom-ai-chips-overtake-gpu-google-hbm.md",
+      "title": "내년엔 맞춤형 AI칩이 GPU보다 많이 팔린다 — 디지타임스 '구글 TPU 801만 개로 엔비디아 910만 개 추격', HBM 수요 점유율 격차도 61%p에서 5%p로",
+      "category": "나노·소재",
+      "date": "2026-12-24",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218789",
+      "description": "대만 디지타임스 리서치는 내년 클라우드 AI 가속기용 HBM 비트 수요가 76.7% 늘고, 맞춤형 AI칩(ASIC) 출하량이 처음으로 GPU를 넘을 것으로 봤다. 구글의 HBM 수요 점유율은 33.3%로 엔비디아(38.6%)에 바짝 붙는다. 삼성전자·SK하이닉스·마이크론이 증설해도 HBM 부족은 이어질 전망이다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218789_223538_4915.png",
+      "imageFallback": "images/cards/2026-12-24-custom-ai-chips-overtake-gpu-google-hbm.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-23-trump-chip-export-bill-pocket-veto.md",
       "title": "수출통제법 서명 앞둔 트럼프의 침묵 — 상원 만장일치·하원 331대 0, 거부권은 뒤집힐 공산 크고 남은 변수는 '주머니 거부권'",
       "category": "경제·주식",

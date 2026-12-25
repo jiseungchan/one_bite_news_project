@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-26-mit-biologists-ai-reckoning-anthropic-conjectures.md",
+      "title": "AI가 가설을 쏟아내면 생물학자는 무엇을 하나 — MIT 테크리뷰 '앤트로픽, 클로드가 만든 추측 250여 개 공개… 검증 실험비로 최대 1억달러'",
+      "category": "AI",
+      "date": "2026-12-26",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "description": "앤트로픽이 클로드가 유전체 데이터에서 찾아낸 과학적 추측 250여 개를 공개하고, 외부 연구실에 추측 하나당 최대 12만달러, 총 최대 1억달러를 주고 검증 실험을 맡기겠다고 했다. MIT 테크리뷰는 생물학계가 경외감과 불안 사이에서 갈라졌다고 전했다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-26-mit-biologists-ai-reckoning-anthropic-conjectures.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-26-microsoft-hacker-ai-agent-logs-30-dollars.md",
+      "title": "MS, 해커와 AI 에이전트의 실제 대화 공개 — 금융기관 25곳 닷새 공격에 AI 비용은 30달러, 에이전트 1개가 14개를 부렸다",
+      "category": "AI",
+      "date": "2026-12-26",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+      "description": "마이크로소프트 보안 연구팀이 해커들이 인터넷에 노출한 서버 수백 대에서 AI 에이전트의 작업 기록과 대화를 확보해 공개했다. AI가 가짜 계좌 데이터를 지어내는 등 엉뚱하게 굴기도 했지만, 금융기관 25곳을 닷새간 공격한 추론 비용은 30달러로 추산됐다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218870_223650_1015.png",
+      "imageFallback": "images/cards/2026-12-26-microsoft-hacker-ai-agent-logs-30-dollars.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-26-china-countermeasures-rare-earth-chip-bill.md",
+      "title": "중국 '반도체 수출통제법 멈추지 않으면 단호한 대응' — 희토류 수출 전면 금지까지 검토, 인민일보는 '외부 압박은 돌파의 디딤돌'",
+      "category": "경제·주식",
+      "date": "2026-12-26",
+      "source": "Taipei Times (Reuters)",
+      "sourceUrl": "https://www.taipeitimes.com/News/biz/archives/2026/12/26/2003870095",
+      "description": "트럼프 대통령이 대중 AI 칩 수출통제법에 서명하겠다고 밝히자 주미 중국대사관은 '정치화·무기화를 멈추라'며 대응 조치를 경고했다. 로이터는 중국이 법 시행 시 희토류 수출 전면 금지를 포함한 광범위한 제한을 검토 중이라고 보도했다.",
+      "image": "https://img.taipeitimes.com/images/2026/12/26/P09-261226-317.jpg",
+      "imageFallback": "images/cards/2026-12-26-china-countermeasures-rare-earth-chip-bill.svg",
+      "imageType": "kept"
+    },
+    {
+      "filename": "2026-12-26-memory-shortage-2027-samsung-skhynix-72-percent.md",
+      "title": "'램 대란' 2027년에도 이어진다 — 메모리 공급 18% 부족 전망, PC값 15.7% 오르고 삼성·SK하이닉스가 코스피 예상 순이익 72% 차지",
+      "category": "나노·소재",
+      "date": "2026-12-26",
+      "source": "글로벌이코노믹",
+      "sourceUrl": "https://www.g-enews.com/article/World/2026/12/202612251816313857fbbec65dfb_1",
+      "description": "WSTS는 2027년 세계 반도체 시장이 2조5986억달러로 44.1% 커지고 그중 메모리가 약 59%를 차지할 것으로 봤다. HBM이 D램 웨이퍼를 빨아들이면서 테크인사이츠는 2027년 말 메모리 공급이 수요보다 약 18% 모자랄 것으로, IDC는 PC 평균판매가격이 15.7% 오를 것으로 전망했다.",
+      "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026122606401103904c35228d2f5175193150103.jpg",
+      "imageFallback": "images/cards/2026-12-26-memory-shortage-2027-samsung-skhynix-72-percent.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-25-us-china-truce-extended-july-2027-match-act-allies.md",
       "title": "미중 무역 휴전 2027년 7월 10일까지 6개월 연장 — 관세는 그대로, 희토류 공급은 유지… 칩 장비 '매치법'엔 EU·네덜란드·일본 반발",
       "category": "경제·주식",

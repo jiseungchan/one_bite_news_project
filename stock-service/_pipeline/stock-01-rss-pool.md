@@ -1,7 +1,7 @@
 # RSS 수집 결과
-수집일: 2026-12-24
+수집일: 2026-12-25
 수집 피드: 7개 / 15개 성공
-총 기사: 140건
+총 기사: 94건
 
 ## 피드별 수집 상태
 
@@ -11,159 +11,113 @@
 | 한국경제 IT | https://www.hankyung.com/feed/it | ❌ 접근 불가 |
 | 한국경제 경제 | https://www.hankyung.com/feed/economy | ❌ 접근 불가 |
 | 한국경제 산업 | https://www.hankyung.com/feed/industry | ❌ 접근 불가 |
-| 매일경제 경제 | https://www.mk.co.kr/rss/30000001/ | ✅ 50건 |
+| 매일경제 경제 | https://www.mk.co.kr/rss/30000001/ | ✅ 36건 |
 | 매일경제 IT/과학 | https://www.mk.co.kr/rss/30100041/ | ✅ 5건 |
-| 매일경제 부동산/금융 | https://www.mk.co.kr/rss/40300001/ | ✅ 50건 |
-| 매일경제 증권/기업 | https://www.mk.co.kr/rss/50200011/ | ✅ 10건 |
+| 매일경제 부동산/금융 | https://www.mk.co.kr/rss/40300001/ | ✅ 33건 |
+| 매일경제 증권/기업 | https://www.mk.co.kr/rss/50200011/ | ✅ 2건 |
 | Reuters Business | https://feeds.reuters.com/reuters/businessNews | ❌ 접근 불가 |
 | Reuters Technology | https://feeds.reuters.com/reuters/technologyNews | ❌ 접근 불가 |
 | Reuters Company | https://feeds.reuters.com/reuters/companyNews | ❌ 접근 불가 |
-| Bloomberg Markets | https://feeds.bloomberg.com/markets/news.rss | ✅ 12건 |
-| Bloomberg Technology | https://feeds.bloomberg.com/technology/news.rss | ✅ 7건 |
+| Bloomberg Markets | https://feeds.bloomberg.com/markets/news.rss | ✅ 13건 |
+| Bloomberg Technology | https://feeds.bloomberg.com/technology/news.rss | ✅ 3건 |
 | Bloomberg Energy | https://feeds.bloomberg.com/energy/news.rss | ❌ 접근 불가 |
-| Bloomberg Economics | https://feeds.bloomberg.com/economics/news.rss | ✅ 6건 |
+| Bloomberg Economics | https://feeds.bloomberg.com/economics/news.rss | ✅ 2건 |
 
 ## 기사 목록
 
 | # | 제목 | 출처 | 섹션 | 링크 |
 |---|------|------|------|------|
-| 1 | 울산 태화강 수상 스포츠 명소 변신…내년 국제 카누대회 열려 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242011 |
-| 2 | 배현진 당원권 1년 정지, 결국 무효…법원, 국힘 징계 뒤집었다 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242010 |
-| 3 | 순천 도로에 등장한 ‘루돌프’…횡단보도 건너는 사슴 화제 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242009 |
-| 4 | [속보] ‘가짜 수산업자 금품수수’ 박영수 前특검, 벌금 1000만원 확정 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242008 |
-| 5 | “국경 넘어 따뜻한 희망되길”…빅뱅 대성, 2억원 통 큰 기부 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/culture/12242002 |
-| 6 | 전남광주 크리스마스 명소…“올해는 ACC서 메리 크리스마스” | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/culture/12242000 |
-| 7 | ‘인천 흉기난동범’ 제압한 시민영웅 5명…대통령 표창 받았다 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12241998 |
-| 8 | [속보] 대법 “최태원, 노소영에 9440억원 현금 지급” 확정 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12241997 |
-| 9 | 고양시 ‘AI 허브’ 유치 위해 한국항공대·딥엑스·삼성중공업과 맞손 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12241996 |
-| 10 | 하루 매출 8000만원 찍었던 장항선, 어쩌다…“쫄딱 망하고 거지 됐다” | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/culture/12241995 |
-| 11 | “주식 배당 늘리려 보험금 떼어 쓰나”…계약자 보호 우려, 무슨 일? | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/economy/12241994 |
-| 12 | 매머드커피, 첫 플래그십 ‘로그원점’ 서울 대학로에 오픈 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/business/12241993 |
-| 13 | 미국투자이민 93만7500달러 시대 개막…2027년, 선제 대응이 관건 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12241992 |
-| 14 | “진짜 힘든 분들만 오세요”…졸업시즌 앞두고 무료 나눔 선언한 꽃집 사장 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12241991 |
-| 15 | 윤건영 “민주당 180석 몰아줬는데 내부 갈등만…6개월간 리더십 발휘 못 해” | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/politics/12241980 |
-| 16 | 李대통령 “한겨울에도 봄은 자라…국민 모두에게 선물 같은 나날 되게 할 것” | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/politics/12241978 |
-| 17 | “배움은 새로운 도약의 출발점”…서울시립대·매경, i-Tax 최고경영자과정 2기 수료식 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/business/12241977 |
-| 18 | “눈썰미가 살렸다”…경부고속도로 차량 화재, 지나던 운전자가 50대 구조 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12241976 |
-| 19 | 피해 교사 10명 중 8명 교권보호위 외면…“추가 민원·아동학대 신고 겁나” | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12241975 |
-| 20 | [메인비즈협회 선정, ‘이달의 혁신기업인’] ㈜늘엔 구영기 대표 인터뷰 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/business/12241974 |
-| 21 | 신분 숨기고 여러 여성에 접근 의혹…‘김재중 보이그룹’ 멤버, 자필 사과 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/culture/12241971 |
-| 22 | 노벨평화상 수상자 이긴 ‘명품백 도배녀’…대통령까지 꿰찬 이유가 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/world/12241970 |
-| 23 | 대우건설, 수소연료전지 사업 키운다…“에너지 신사업 보폭 확대” | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/realestate/12241969 |
-| 24 | 국내 HVDC 케이블의 산실 ‘LS전선 동해사업장… 글로벌 HVDC 시장 이끈다 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/business/12241967 |
-| 25 | 美 반도체주 반등에 코스피, 5300선 목전…삼전닉스 동반 상승 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/stock/12241966 |
-| 26 | [MK시그널] 피에스케이, PR 스트립 경쟁력과 실적 호조 등에 주가 상승세... MK시그널 추천 후 상승률 24.91% 기록 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/stock/12241965 |
-| 27 | “19년간 차량 682대 지원”…한국앤컴퍼니그룹, 이동 취약계층 지원 확대 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/business/12241964 |
-| 28 | “숨만 쉬고 살아도 매달 100만원 넘게 나가네”…서울 평균 월세 135만원 넘어 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12241963 |
-| 29 | [MK 골든크로스 돌파종목 : 대우건설(047040) & 디지아이(043360)] | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/stock/12241962 |
-| 30 | “독도 박물관이 사라졌다”…글로벌 여행 플랫폼 일본어 페이지에 무슨 일 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12241960 |
-| 31 | 한화 건설부문, ‘서울형 친환경 공사장’ 유공자 포상서3개 부문 서울시장 표창 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/realestate/12241959 |
-| 32 | 엔비디아 최대 고객 된 ‘이 회사’…내년 AI 칩만 334조원어치 쓸어 담는다 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/world/12241958 |
-| 33 | 김민석 “탄핵, 충분한 토론 통해 당론 결정된 것…선 넘는 의원들에 경고” | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/politics/12241957 |
-| 34 | “고속도로 햇빛으로 재탄생”…남부발전, 태양광 19개소 준공 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/business/12241956 |
-| 35 | “지역사회 안전문화 확산”…서부발전, 어린이 등굣길 교통안전 캠페인 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/business/12241955 |
-| 36 | “4·9호선 걸어서 이용”…‘남양주풍양역 대광로제비앙 퍼스티어’ 1월 공급 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/realestate/12241951 |
-| 37 | 챗GPT와 함께하는 새해 준비는 뭐가 달랐을까…‘닷생본부’ 팝업 가보니 [르포] | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/culture/12241944 |
-| 38 | “어쩐지 사표 던질 때 다들 말리더라”…‘매출 0원’ 사업자 36만명 육박 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/economy/12241943 |
-| 39 | “너무 행복해서 눈물 나”…심형탁, ‘세 아이 아빠’ 꿈 한방에 이뤘다 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/culture/12241942 |
-| 40 | “운전석서 의식 잃은 채 발견”…47세 유명 방송인 또 체포, 옆엔 빈 술병 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/world/12241940 |
-| 41 | 1.6조 부담에도 램프 판다…현대모비스 ‘비싼 결단’에 주주들 웃는 이유 [오늘 나온 보고서] | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/stock/12241936 |
-| 42 | “버킨백 드는 걸 보니 나랑 통하겠네”…트럼프가 로드리게스를 낙점한 이유 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/world/12241933 |
-| 43 | 건물 한가운데 유형문화재…전 세계 딱 18곳뿐인 호텔, 도쿄 상륙 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/culture/12241930 |
-| 44 | “공연 보러 한국 가요” 콘서트 티켓 예매자 5명 중 1명이 외국인 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/culture/12241928 |
-| 45 | 김현숙은 공개 지지, 아이유는 댓글창 폐쇄…대법원장 탄핵 정국에 연예계도 시끌 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12241923 |
-| 46 | 들불처럼 번지는 ‘조희대 탄핵 규탄’…대학가 16곳 학생총회 의결 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12241920 |
-| 47 | “중국과 사이 아주 좋다” 거듭 강조한 트럼프…무역휴전 6개월 연장 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/world/12241918 |
-| 48 | 머스크 “27년은 기괴할 것” ... 올트먼, AI 규제필요 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/business/12241916 |
-| 49 | “78만원 찍고 31만원까지 밀렸다”…현대차, 로봇 사업 새 성장동력 될까 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/stock/12241914 |
-| 50 | “지드래곤 재계약 필요 없을 만큼 계약기간 남아”…갤럭시코퍼레이션, 계약 만료설 일축 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/culture/12241912 |
-| 51 | “주식 배당 늘리려 보험금 떼어 쓰나”…계약자 보호 우려, 무슨 일? | 매일경제 IT/과학 | IT/과학 | https://www.mk.co.kr/news/economy/12241994 |
-| 52 | “어쩐지 사표 던질 때 다들 말리더라”…‘매출 0원’ 사업자 36만명 육박 | 매일경제 IT/과학 | IT/과학 | https://www.mk.co.kr/news/economy/12241943 |
-| 53 | “이 와중에 설마 아파트값 더 뛰겠어?”…집값상승 기대 9개월 만에 최대폭 하락 | 매일경제 IT/과학 | IT/과학 | https://www.mk.co.kr/news/economy/12241894 |
-| 54 | “주식창 열었다가 조용히 배달앱 닫았습니다”…석 달째 꺾이는 소비심리 | 매일경제 IT/과학 | IT/과학 | https://www.mk.co.kr/news/economy/12241839 |
-| 55 | “소득 60%가 이자로 빠져”…집값 낮추는 금리인상, 취약 자영업자는 비명 | 매일경제 IT/과학 | IT/과학 | https://www.mk.co.kr/news/economy/12241817 |
-| 56 | 울산 태화강 수상 스포츠 명소 변신…내년 국제 카누대회 열려 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242011 |
-| 57 | 배현진 당원권 1년 정지, 결국 무효…법원, 국힘 징계 뒤집었다 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242010 |
-| 58 | 순천 도로에 등장한 ‘루돌프’…횡단보도 건너는 사슴 화제 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242009 |
-| 59 | [속보] ‘가짜 수산업자 금품수수’ 박영수 前특검, 벌금 1000만원 확정 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242008 |
-| 60 | ‘인천 흉기난동범’ 제압한 시민영웅 5명…대통령 표창 받았다 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12241998 |
-| 61 | [속보] 대법 “최태원, 노소영에 9440억원 현금 지급” 확정 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12241997 |
-| 62 | 고양시 ‘AI 허브’ 유치 위해 한국항공대·딥엑스·삼성중공업과 맞손 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12241996 |
-| 63 | “주식 배당 늘리려 보험금 떼어 쓰나”…계약자 보호 우려, 무슨 일? | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/economy/12241994 |
-| 64 | 미국투자이민 93만7500달러 시대 개막…2027년, 선제 대응이 관건 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12241992 |
-| 65 | “진짜 힘든 분들만 오세요”…졸업시즌 앞두고 무료 나눔 선언한 꽃집 사장 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12241991 |
-| 66 | 윤건영 “민주당 180석 몰아줬는데 내부 갈등만…6개월간 리더십 발휘 못 해” | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/politics/12241980 |
-| 67 | 李대통령 “한겨울에도 봄은 자라…국민 모두에게 선물 같은 나날 되게 할 것” | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/politics/12241978 |
-| 68 | “배움은 새로운 도약의 출발점”…서울시립대·매경, i-Tax 최고경영자과정 2기 수료식 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/business/12241977 |
-| 69 | “눈썰미가 살렸다”…경부고속도로 차량 화재, 지나던 운전자가 50대 구조 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12241976 |
-| 70 | 피해 교사 10명 중 8명 교권보호위 외면…“추가 민원·아동학대 신고 겁나” | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12241975 |
-| 71 | [메인비즈협회 선정, ‘이달의 혁신기업인’] ㈜늘엔 구영기 대표 인터뷰 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/business/12241974 |
-| 72 | [속보]국민 65.7% “李대통령 재판 재개 필요하다” -코리아정보리서치 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/business/12241973 |
-| 73 | 노벨평화상 수상자 이긴 ‘명품백 도배녀’…대통령까지 꿰찬 이유가 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/world/12241970 |
-| 74 | 대우건설, 수소연료전지 사업 키운다…“에너지 신사업 보폭 확대” | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/realestate/12241969 |
-| 75 | 국내 HVDC 케이블의 산실 ‘LS전선 동해사업장… 글로벌 HVDC 시장 이끈다 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/business/12241967 |
-| 76 | 美 반도체주 반등에 코스피, 5300선 목전…삼전닉스 동반 상승 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/stock/12241966 |
-| 77 | [MK시그널] 피에스케이, PR 스트립 경쟁력과 실적 호조 등에 주가 상승세... MK시그널 추천 후 상승률 24.91% 기록 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/stock/12241965 |
-| 78 | “숨만 쉬고 살아도 매달 100만원 넘게 나가네”…서울 평균 월세 135만원 넘어 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12241963 |
-| 79 | [MK 골든크로스 돌파종목 : 대우건설(047040) & 디지아이(043360)] | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/stock/12241962 |
-| 80 | “독도 박물관이 사라졌다”…글로벌 여행 플랫폼 일본어 페이지에 무슨 일 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12241960 |
-| 81 | 한화 건설부문, ‘서울형 친환경 공사장’ 유공자 포상서3개 부문 서울시장 표창 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/realestate/12241959 |
-| 82 | 엔비디아 최대 고객 된 ‘이 회사’…내년 AI 칩만 334조원어치 쓸어 담는다 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/world/12241958 |
-| 83 | “고속도로 햇빛으로 재탄생”…남부발전, 태양광 19개소 준공 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/business/12241956 |
-| 84 | “지역사회 안전문화 확산”…서부발전, 어린이 등굣길 교통안전 캠페인 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/business/12241955 |
-| 85 | “4·9호선 걸어서 이용”…‘남양주풍양역 대광로제비앙 퍼스티어’ 1월 공급 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/realestate/12241951 |
-| 86 | 챗GPT와 함께하는 새해 준비는 뭐가 달랐을까…‘닷생본부’ 팝업 가보니 [르포] | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/culture/12241944 |
-| 87 | “어쩐지 사표 던질 때 다들 말리더라”…‘매출 0원’ 사업자 36만명 육박 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/economy/12241943 |
-| 88 | 앤트로픽 11% 급등...트럼프 칩 수출통제법 ‘거부권’ 기대 [뉴욕증시] | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/world/12241938 |
-| 89 | 1.6조 부담에도 램프 판다…현대모비스 ‘비싼 결단’에 주주들 웃는 이유 [오늘 나온 보고서] | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/stock/12241936 |
-| 90 | “버킨백 드는 걸 보니 나랑 통하겠네”…트럼프가 로드리게스를 낙점한 이유 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/world/12241933 |
-| 91 | 건물 한가운데 유형문화재…전 세계 딱 18곳뿐인 호텔, 도쿄 상륙 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/culture/12241930 |
-| 92 | “공연 보러 한국 가요” 콘서트 티켓 예매자 5명 중 1명이 외국인 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/culture/12241928 |
-| 93 | 김현숙은 공개 지지, 아이유는 댓글창 폐쇄…대법원장 탄핵 정국에 연예계도 시끌 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12241923 |
-| 94 | 들불처럼 번지는 ‘조희대 탄핵 규탄’…대학가 16곳 학생총회 의결 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12241920 |
-| 95 | “중국과 사이 아주 좋다” 거듭 강조한 트럼프…무역휴전 6개월 연장 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/world/12241918 |
-| 96 | 머스크 “27년은 기괴할 것” ... 올트먼, AI 규제필요 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/business/12241916 |
-| 97 | “78만원 찍고 31만원까지 밀렸다”…현대차, 로봇 사업 새 성장동력 될까 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/stock/12241914 |
-| 98 | 청년들의 함성, 헌재가 답할 차례다 [김세형 칼럼] | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/columnists/12241906 |
-| 99 | “내년 원가 부담 줄고 수익성 개선”…키움증권, 롯데칠성 목표가 16만원 유지 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/stock/12241903 |
-| 100 | “이 와중에 설마 아파트값 더 뛰겠어?”…집값상승 기대 9개월 만에 최대폭 하락 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/economy/12241894 |
-| 101 | 매경이 전하는 세상의 지식 (매-세-지, 12월 24일) | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12241448 |
-| 102 | 최태원·노소영 재산분할 오늘 결론…9년 다툼 마침표 찍나 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12241860 |
-| 103 | 현대차, 자동차도 로봇도 선두에 선다...아틀라스로 ‘로봇리더십’ 각인 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/business/12241856 |
-| 104 | 하룻밤에 ‘1000만원대’ 하이엔드 숙소…울릉도에 숨어 있습니다 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/culture/12241854 |
-| 105 | 고시촌 1번지, 천지개벽 시작됐다…21년만에 재개발 첫 삽 뜬 신림 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/realestate/12241853 |
-| 106 | 美 반도체주 반등에 코스피, 5300선 목전…삼전닉스 동반 상승 | 매일경제 증권/기업 | 증권/기업 | https://www.mk.co.kr/news/stock/12241966 |
-| 107 | [MK시그널] 피에스케이, PR 스트립 경쟁력과 실적 호조 등에 주가 상승세... MK시그널 추천 후 상승률 24.91% 기록 | 매일경제 증권/기업 | 증권/기업 | https://www.mk.co.kr/news/stock/12241965 |
-| 108 | [MK 골든크로스 돌파종목 : 대우건설(047040) & 디지아이(043360)] | 매일경제 증권/기업 | 증권/기업 | https://www.mk.co.kr/news/stock/12241962 |
-| 109 | 1.6조 부담에도 램프 판다…현대모비스 ‘비싼 결단’에 주주들 웃는 이유 [오늘 나온 보고서] | 매일경제 증권/기업 | 증권/기업 | https://www.mk.co.kr/news/stock/12241936 |
-| 110 | 머스크 “27년은 기괴할 것” ... 올트먼, AI 규제필요 | 매일경제 증권/기업 | 증권/기업 | https://www.mk.co.kr/news/business/12241916 |
-| 111 | “78만원 찍고 31만원까지 밀렸다”…현대차, 로봇 사업 새 성장동력 될까 | 매일경제 증권/기업 | 증권/기업 | https://www.mk.co.kr/news/stock/12241914 |
-| 112 | “내년 원가 부담 줄고 수익성 개선”…키움증권, 롯데칠성 목표가 16만원 유지 | 매일경제 증권/기업 | 증권/기업 | https://www.mk.co.kr/news/stock/12241903 |
-| 113 | “그냥 단타나 칠 껄” 후회하는 개미들…‘사팔사팔’ 수익은 더 엉망 | 매일경제 증권/기업 | 증권/기업 | https://www.mk.co.kr/news/stock/12241829 |
-| 114 | 내년 삼전닉스 260조 주주환원 전망 … 코스피 수급 판이 바뀐다 | 매일경제 증권/기업 | 증권/기업 | https://www.mk.co.kr/news/stock/12241251 |
-| 115 | 회계사 수습 대란·AI 전환·감리주기 단축…올해 회계업계 10대 뉴스 | 매일경제 증권/기업 | 증권/기업 | https://www.mk.co.kr/news/stock/12241801 |
-| 116 | Asian Stocks Advance on Tech Rebound, Trade Truce: Markets Wrap | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates |
-| 117 | Carlsberg India Set to Debut as Liquor Makers Line Up IPOs | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos |
-| 118 | Latest Oil Market News and Analysis for Dec. 24 | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24 |
-| 119 | Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom |
-| 120 | US and China Agree to Extend Trade Truce | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video |
-| 121 | Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path |
-| 122 | Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings |
-| 123 | Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/videos/2026-12-23/stocks-to-end-2027-up-significantly-morgan-stanley-video |
-| 124 | Massachusetts Opts Into Trump School Choice Program on a Lag | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/articles/2026-12-23/massachusetts-opts-into-trump-s-school-choice-program-on-a-lag |
-| 125 | MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts |
-| 126 | Pension Funds Warn Cyber Spending Will Eat Into Company Profits | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/articles/2026-12-23/pension-funds-warn-cyber-spending-will-eat-into-company-profits |
-| 127 | A Stunning Report About How Anthropic Really Works | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works |
-| 128 | China Threatens to Retaliate Against US Over Latest Tech Curbs | Bloomberg Technology | 기술 | https://www.bloomberg.com/news/articles/2026-12-24/china-threatens-to-retaliate-against-us-over-latest-tech-curbs |
-| 129 | SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use | Bloomberg Technology | 기술 | https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy |
-| 130 | SK Hynix to Commit $10 Billion to AI, Semiconductor Fund | Bloomberg Technology | 기술 | https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund |
-| 131 | Cable One Delisted From NYSE Due to Low Share Price | Bloomberg Technology | 기술 | https://www.bloomberg.com/news/articles/2026-12-23/cable-one-delisted-from-nyse-due-to-low-share-price |
-| 132 | Hello Kitty Maker Bets Big on Movies and Games | Bloomberg Technology | 기술 | https://www.bloomberg.com/news/videos/2026-12-23/hello-kitty-maker-bets-big-on-movies-and-games-video |
-| 133 | Daymond John & Kerim Kfuri on Supply Chain Management | Bloomberg Technology | 기술 | https://www.bloomberg.com/news/videos/2026-12-23/daymond-john-kerim-kfuri-on-supply-chain-management-video |
-| 134 | Brazil Police Accuse Ex-Minister Guedes of Crimes Tied to Crypto | Bloomberg Technology | 기술 | https://www.bloomberg.com/news/articles/2026-12-23/brazil-police-accuse-ex-minister-guedes-of-crimes-tied-to-crypto |
-| 135 | Japan Said to More Than Double Retail JGB Sales to $95.8 billion | Bloomberg Economics | 경제 | https://www.bloomberg.com/news/articles/2026-12-24/japan-said-to-more-than-double-retail-jgb-sales-to-95-8-billion |
-| 136 | Takaichi’s Record Budget Allays Bond Fears While Risks Remain | Bloomberg Economics | 경제 | https://www.bloomberg.com/news/articles/2026-12-23/takaichi-s-record-budget-allays-bond-fears-while-risks-remain |
-| 137 | Uruguay Hikes Key Rate to 6.25% Amid Above Target Inflation | Bloomberg Economics | 경제 | https://www.bloomberg.com/news/articles/2026-12-23/uruguay-hikes-key-rate-to-6-25-amid-above-target-inflation |
-| 138 | US Durable Goods Manufacturing Is Now Expanding in 49 States | Bloomberg Economics | 경제 | https://www.bloomberg.com/news/articles/2026-12-23/us-durable-goods-manufacturing-is-now-expanding-in-49-states |
-| 139 | The US Town at the Center of a Nuclear Future | Bloomberg Economics | 경제 | https://www.bloomberg.com/news/videos/2026-12-23/the-us-town-at-the-center-of-a-nuclear-future-video |
-| 140 | US New-Home Sales Drop to Lowest Level Since September 2022 | Bloomberg Economics | 경제 | https://www.bloomberg.com/news/articles/2026-12-23/us-new-home-sales-slump-to-slowest-pace-since-september-2022 |
+| 1 | JYP 10억·아이유 6억·임영웅 4억…무려 24억6000만원 ‘착한 플렉스’ | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/culture/12242741 |
+| 2 | “인증샷 찍고 나면 손절?”…버터떡 10일·두쫀쿠 17일 ‘초단기전’ 유행 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/economy/12242740 |
+| 3 | “SKY 합격해도 안 간다”…수시 등록 포기자 2500명, 역대급 규모 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242735 |
+| 4 | “2위였던 유담, 기준대로면 6위?”…학내 1인 시위에 학생총회까지 ‘들썩’ | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242734 |
+| 5 | “강릉에 땅 샀어?”란 소리까지 듣는 한 프리랜서는 왜 강릉 여행이 기쁨을 준다고 했을까 [장주영 기자의 여책저책] | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/culture/12242733 |
+| 6 | “나랑 싸워볼래?” 여행객끼리 주먹 맞대는 태국의 이 섬 [르포] | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/culture/12242732 |
+| 7 | “코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/stock/12242729 |
+| 8 | 성탄절 다음날, 영하 16도까지 떨어진다…낮에도 대부분 영하 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242728 |
+| 9 | “1년 비워둔 집에 낯선 남성 6명이”…알고 보니 불법체류 중국인 ‘아지트’ | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242726 |
+| 10 | 월 2만원 vs 연 46만원…‘일타강사’ 이지영, 이투스에 최후통첩 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242725 |
+| 11 | “교육자로서 마지막 양심”…이지영, 이투스 인강 중단 선언한 이유 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242723 |
+| 12 | “AI 보다 모르는 선배한테 왜 물어봐요”…직장서 설 자리 잃은 ‘사수’들 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242721 |
+| 13 | 워킷, 웹예능 ‘회사원 브라이언’과 협업…물류 현장 직무 체험 콘텐츠 공개 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/business/12242440 |
+| 14 | AI 에이전트, 인간의 통제가 필요한 문명의 선물 [지평 테크레이더] | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242589 |
+| 15 | “이번엔 선결제 안 하나요?”…아이유 이어 유리도 악플 몸살, 결국 칼 빼들었다 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242718 |
+| 16 | [단독] 정용진의 10번째 조선호텔, 대학로 진출…메리어트 간판 단다 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/culture/12242716 |
+| 17 | “트리 하나 세우려면 땅값만 6억6000만원”…크리스마스에 7만명 몰리는 ‘이 동네’ | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/realestate/12242714 |
+| 18 | KB증권, IB 3개 그룹서 2개로 재편...AI·디지털본부 대표 직속으로 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242713 |
+| 19 | 과학고→서울대 공대→서울대 음대…‘1398만뷰 지휘자’ 백윤학의 반전 이력 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/culture/12242712 |
+| 20 | “트럼프, 백악관 연회장 공사하다가”…‘美대통령 벙커’ 위치 노출돼 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/world/12242711 |
+| 21 | 반도체 개발 맡겼더니 결혼한 AI…다른 연구 40%서도 딴짓했다 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/it/12242709 |
+| 22 | “다른 선진국들은 못 해낸 일”…WP, 한국 출산율 반등 배경에 주목 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/economy/12242707 |
+| 23 | 아시아나 마지막 비행 이후… 승객이 알아야 할 변화는? [항공+] | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/culture/12242705 |
+| 24 | 매경이 전하는 세상의 지식 (매-세-지, 12월 25일) | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242430 |
+| 25 | 글로벌 공급망 시대, 하도급법이 나아갈 방향 [BKL 공정거래리포트] | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242635 |
+| 26 | [단독] “급할 때 쓰려고 뚫었는데”…비상금대출 한도 60% 넘게 썼다 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/economy/12242696 |
+| 27 | 조 대법원장 헌재 출석 여부 주목…29일 첫 변론준비기일, 출석 가능성은? | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242695 |
+| 28 | “햇빛 볼 시간도 없나”…20대 10명 중 7명 비타민D 부족, 60대보다 심각 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/it/12242694 |
+| 29 | 당진 우드펠릿 제조업체서 불…창고 1동 전소·인명피해 없어 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242693 |
+| 30 | 강남세브란스, 상급병원서 탈락했다…의정부성모·제주대 등 지정 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/it/12242692 |
+| 31 | 147대1 뚫고 합격한 예보 신입 6명…출근 직전 “안갈랍니다” 통보 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/economy/12242691 |
+| 32 | [단독] 초시동차합격·압도적 1등…‘국시냥이’ 8901명 검증한다 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242690 |
+| 33 | 서울대 학과순위 새로 쓰나…삼전닉스 반도체 계약학과 생긴다 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/society/12242689 |
+| 34 | “길은 본래 없었다” … 한국에 없는 ‘MW’, 서른여덟 살 포도나무가 뿌리내리는 법 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/business/12242357 |
+| 35 | 돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’ | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/economy/12242401 |
+| 36 | “노후, 지방 살며 월 463만원 받는다” … 새해부터 주택연금 ‘확’ 바뀐다 | 매일경제 경제 | 경제 | https://www.mk.co.kr/news/economy/12242412 |
+| 37 | “다른 선진국들은 못 해낸 일”…WP, 한국 출산율 반등 배경에 주목 | 매일경제 IT/과학 | IT/과학 | https://www.mk.co.kr/news/economy/12242707 |
+| 38 | [단독] “급할 때 쓰려고 뚫었는데”…비상금대출 한도 60% 넘게 썼다 | 매일경제 IT/과학 | IT/과학 | https://www.mk.co.kr/news/economy/12242696 |
+| 39 | 147대1 뚫고 합격한 예보 신입 6명…출근 직전 “안갈랍니다” 통보 | 매일경제 IT/과학 | IT/과학 | https://www.mk.co.kr/news/economy/12242691 |
+| 40 | 돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’ | 매일경제 IT/과학 | IT/과학 | https://www.mk.co.kr/news/economy/12242401 |
+| 41 | “노후, 지방 살며 월 463만원 받는다” … 새해부터 주택연금 ‘확’ 바뀐다 | 매일경제 IT/과학 | IT/과학 | https://www.mk.co.kr/news/economy/12242412 |
+| 42 | “인증샷 찍고 나면 손절?”…버터떡 10일·두쫀쿠 17일 ‘초단기전’ 유행 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/economy/12242740 |
+| 43 | “SKY 합격해도 안 간다”…수시 등록 포기자 2500명, 역대급 규모 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242735 |
+| 44 | “2위였던 유담, 기준대로면 6위?”…학내 1인 시위에 학생총회까지 ‘들썩’ | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242734 |
+| 45 | “강릉에 땅 샀어?”란 소리까지 듣는 한 프리랜서는 왜 강릉 여행이 기쁨을 준다고 했을까 [장주영 기자의 여책저책] | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/culture/12242733 |
+| 46 | “나랑 싸워볼래?” 여행객끼리 주먹 맞대는 태국의 이 섬 [르포] | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/culture/12242732 |
+| 47 | “코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/stock/12242729 |
+| 48 | 성탄절 다음날, 영하 16도까지 떨어진다…낮에도 대부분 영하 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242728 |
+| 49 | “1년 비워둔 집에 낯선 남성 6명이”…알고 보니 불법체류 중국인 ‘아지트’ | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242726 |
+| 50 | 월 2만원 vs 연 46만원…‘일타강사’ 이지영, 이투스에 최후통첩 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242725 |
+| 51 | “교육자로서 마지막 양심”…이지영, 이투스 인강 중단 선언한 이유 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242723 |
+| 52 | “AI 보다 모르는 선배한테 왜 물어봐요”…직장서 설 자리 잃은 ‘사수’들 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242721 |
+| 53 | 워킷, 웹예능 ‘회사원 브라이언’과 협업…물류 현장 직무 체험 콘텐츠 공개 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/business/12242440 |
+| 54 | AI 에이전트, 인간의 통제가 필요한 문명의 선물 [지평 테크레이더] | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242589 |
+| 55 | “이번엔 선결제 안 하나요?”…아이유 이어 유리도 악플 몸살, 결국 칼 빼들었다 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242718 |
+| 56 | [단독] 정용진의 10번째 조선호텔, 대학로 진출…메리어트 간판 단다 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/culture/12242716 |
+| 57 | “트리 하나 세우려면 땅값만 6억6000만원”…크리스마스에 7만명 몰리는 ‘이 동네’ | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/realestate/12242714 |
+| 58 | KB증권, IB 3개 그룹서 2개로 재편...AI·디지털본부 대표 직속으로 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242713 |
+| 59 | “트럼프, 백악관 연회장 공사하다가”…‘美대통령 벙커’ 위치 노출돼 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/world/12242711 |
+| 60 | “다른 선진국들은 못 해낸 일”…WP, 한국 출산율 반등 배경에 주목 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/economy/12242707 |
+| 61 | 아시아나 마지막 비행 이후… 승객이 알아야 할 변화는? [항공+] | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/culture/12242705 |
+| 62 | 매경이 전하는 세상의 지식 (매-세-지, 12월 25일) | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242430 |
+| 63 | 글로벌 공급망 시대, 하도급법이 나아갈 방향 [BKL 공정거래리포트] | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242635 |
+| 64 | [단독] “급할 때 쓰려고 뚫었는데”…비상금대출 한도 60% 넘게 썼다 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/economy/12242696 |
+| 65 | 조 대법원장 헌재 출석 여부 주목…29일 첫 변론준비기일, 출석 가능성은? | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242695 |
+| 66 | “햇빛 볼 시간도 없나”…20대 10명 중 7명 비타민D 부족, 60대보다 심각 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/it/12242694 |
+| 67 | 당진 우드펠릿 제조업체서 불…창고 1동 전소·인명피해 없어 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242693 |
+| 68 | 못하는 게 없는 무결점 선수…女 챔피언들이 인정한 골프 달인은 김민솔 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/sports/12242683 |
+| 69 | 강남세브란스, 상급병원서 탈락했다…의정부성모·제주대 등 지정 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/it/12242692 |
+| 70 | 147대1 뚫고 합격한 예보 신입 6명…출근 직전 “안갈랍니다” 통보 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/economy/12242691 |
+| 71 | [단독] 초시동차합격·압도적 1등…‘국시냥이’ 8901명 검증한다 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242690 |
+| 72 | 서울대 학과순위 새로 쓰나…삼전닉스 반도체 계약학과 생긴다 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/society/12242689 |
+| 73 | 돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’ | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/economy/12242401 |
+| 74 | “노후, 지방 살며 월 463만원 받는다” … 새해부터 주택연금 ‘확’ 바뀐다 | 매일경제 부동산/금융 | 부동산/금융 | https://www.mk.co.kr/news/economy/12242412 |
+| 75 | “코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니 | 매일경제 증권/기업 | 증권/기업 | https://www.mk.co.kr/news/stock/12242729 |
+| 76 | KB증권, IB 3개 그룹서 2개로 재편...AI·디지털본부 대표 직속으로 | 매일경제 증권/기업 | 증권/기업 | https://www.mk.co.kr/news/society/12242713 |
+| 77 | Japan Stock Foreign Inflows Set for 13-Year High in 2026 | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026 |
+| 78 | Mexico’s Utility Grants Approval To 46 Renewable Energy Projects | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects |
+| 79 | Bloomberg News Now | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as |
+| 80 | Strong, Unusually Warm Storm Lashes Northeastern US | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video |
+| 81 | A Year of Market Shocks Leaves Wall Street Split on 2027 Trades | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades |
+| 82 | ‘Dunesday’ Boosts Holiday Box Office | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video |
+| 83 | LME Makes Fourth Aluminum Market Intervention to Ease Crunch | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze |
+| 84 | Stocks edge higher following US-China trade truce extension | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video |
+| 85 | Chelsea Clock Company Bets on Market For Heritage Pieces | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video |
+| 86 | XPLR Infrastructure Soars, SK Hynix Down ｜ Stock Movers | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video |
+| 87 | National Sovereignty for Sale | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/newsletters/2026-12-24/national-sovereignty-for-sale |
+| 88 | Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo |
+| 89 | MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties | Bloomberg Markets | 시장 | https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties |
+| 90 | AI Trade Faces Test on Returns Says Troy Gayeski | Bloomberg Technology | 기술 | https://www.bloomberg.com/news/videos/2026-12-24/ai-trade-faces-test-on-returns-says-troy-gayeski-video |
+| 91 | Fears Have Eased Expectations on AI Trade, Says Jeanne Sun | Bloomberg Technology | 기술 | https://www.bloomberg.com/news/videos/2026-12-24/fears-have-eased-expectations-on-ai-trade-jeanne-sun-video |
+| 92 | How China Runs an Alleged Intelligence Asset Like Alice Huang | Bloomberg Technology | 기술 | https://www.bloomberg.com/news/videos/2026-12-24/how-china-runs-an-alleged-intelligence-asset-like-alice-huang |
+| 93 | Japan’s Cabinet Approves Record $937 Billion Budget for FY2027 | Bloomberg Economics | 경제 | https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027 |
+| 94 | BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year | Bloomberg Economics | 경제 | https://www.bloomberg.com/news/articles/2026-12-24/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-more-hikes |

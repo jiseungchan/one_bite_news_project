@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-27-samsung-skhynix-memory-lta-seven-years.md",
+      "title": "메모리 장기계약, 5년에서 7년으로 — 삼성·SK하이닉스에 빅테크가 2033년 물량까지 예약, 일부는 '10년 계약' 요구",
+      "category": "나노·소재",
+      "date": "2026-12-27",
+      "source": "서울경제 (Seoul Economic Daily)",
+      "sourceUrl": "https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years",
+      "description": "삼성전자와 SK하이닉스가 글로벌 빅테크와 맺는 메모리 장기공급계약(LTA) 기간을 최장 5년에서 7년으로 늘렸다. 2028년 공급 부족 해소 전망에도 빅테크는 2033년 물량까지 묶고 있고, 마이크론도 계약 기간을 7년으로 늘리는 중이다.",
+      "image": "https://wimg.sedaily.com/news/cms/2026/12/23/news-p.v1.20260128.b5a6715219eb40a68e744e82360f5256_P1.png",
+      "imageFallback": "images/cards/2026-12-27-samsung-skhynix-memory-lta-seven-years.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-27-qwen-97-percent-neurons-reasoning-core.md",
+      "title": "AI에서 지식을 빼면 '생각하는 뼈대'만 남을까 — 알리바바 큐원 350억 매개변수 모델에서 뉴런 97%를 덜어내고 29억9000만 개 '추론 핵심'만 남긴 실험",
+      "category": "AI",
+      "date": "2026-12-27",
+      "source": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+      "description": "'케일(Cale)' 프로젝트 개발자들이 알리바바의 350억 매개변수 큐원 모델에서 MoE 뉴런의 약 97%를 걷어내 약 29억9000만 매개변수의 '추론 핵심'만 남겼다. 재학습 없이도 논리 퍼즐·표 결합·계산기 활용이 가능했고, 수도 이름 같은 지식은 잃었지만 모르면 모른다고 답하는 경향이 커졌다.",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg",
+      "imageFallback": "images/cards/2026-12-27-qwen-97-percent-neurons-reasoning-core.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-27-japan-semiconductor-39-trillion-yen-kioxia-rapidus.md",
+      "title": "일본, 5년간 반도체에 39조4000억엔 — 17개 전략산업 160조엔 중 25%, 키옥시아 메모리 5조엔·라피더스 2나노 7조엔 이상",
+      "category": "경제·주식",
+      "date": "2026-12-27",
+      "source": "한국경제",
+      "sourceUrl": "https://www.hankyung.com/article/2026122524221",
+      "description": "일본 정부가 25일 각의에서 AI·반도체 등 17개 전략산업에 160조엔(약 1323조원)을 투입하는 '일본 성장전략 실행계획'을 확정했다. 이 가운데 약 25%인 39조4000억엔(약 326조원)이 반도체 민관 투자에 배정됐다.",
+      "image": "images/cards/2026-12-27-japan-semiconductor-39-trillion-yen-kioxia-rapidus.svg",
+      "imageFallback": "images/cards/2026-12-27-japan-semiconductor-39-trillion-yen-kioxia-rapidus.svg",
+      "imageType": "card"
+    },
+    {
+      "filename": "2026-12-27-ant-group-ling-3-3-flash-open-model-2nd.md",
+      "title": "앤트그룹 '링 3.3 플래시', 오픈웨이트 모델 지능 지수 2위 — 매개변수는 그대로 두고 점수 30→41점, 환각률은 34.7%에서 20.8%로",
+      "category": "AI",
+      "date": "2026-12-27",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218884",
+      "description": "중국 앤트그룹이 25일 멀티모달 MoE 모델 '링 3.3 플래시'를 MIT 라이선스로 공개했다. 아티피셜 애널리시스 지능 지수 41점으로 오픈웨이트 모델 중 문샷 AI '키미 K3.1 프로'(43점)에 이어 2위에 올랐다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218884_223671_1737.png",
+      "imageFallback": "images/cards/2026-12-27-ant-group-ling-3-3-flash-open-model-2nd.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-26-mit-biologists-ai-reckoning-anthropic-conjectures.md",
       "title": "AI가 가설을 쏟아내면 생물학자는 무엇을 하나 — MIT 테크리뷰 '앤트로픽, 클로드가 만든 추측 250여 개 공개… 검증 실험비로 최대 1억달러'",
       "category": "AI",

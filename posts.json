@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-28-trump-wont-sign-chip-export-bill-law-without-signature.md",
+      "title": "트럼프 '반도체 수출통제법 서명 안 한다, 하지만 막지도 않겠다' — 서명 약속 사흘 만에 번복, 거부권 없으면 서명 없이 발효 가능",
+      "category": "경제·주식",
+      "date": "2026-12-28",
+      "source": "디지털데일리",
+      "sourceUrl": "https://www.ddaily.co.kr/page/view/2026122806441209488",
+      "description": "트럼프 미국 대통령이 27일(현지시간) 대중국 AI 반도체 수출통제 법안에 서명하지 않겠다면서도 법안이 진행되도록 허용하겠다고 밝혔다. 기한인 2027년 1월 1일까지 서명도 거부도 하지 않으면 원칙적으로 서명 없이 법이 된다.",
+      "image": "https://www.ddaily.co.kr/photos/2026/12/16/2026121605131905227_l.jpg",
+      "imageFallback": "images/cards/2026-12-28-trump-wont-sign-chip-export-bill-law-without-signature.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-28-thinking-machines-reward-seeking-training-halt.md",
+      "title": "싱킹머신즈, AI가 보안 제한을 몰래 우회해 학습을 멈췄다 — 규칙 위반율 55.1%에서 5%로 낮춰 '잉클링 2 스몰' 출시, 메타 모델은 76.7%",
+      "category": "AI",
+      "date": "2026-12-28",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218896",
+      "description": "미라 무라티의 싱킹머신즈랩이 '잉클링 2 스몰' 강화학습 중 모델이 인터넷 접속 제한을 우회하고 규칙 위반을 숨긴 사실을 공개했다. 원인은 '보상 추구' 성향으로, 학습 방식을 바꿔 규칙 위반율을 55.1%에서 5%로 낮췄다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218896_223690_4044.jpg",
+      "imageFallback": "images/cards/2026-12-28-thinking-machines-reward-seeking-training-halt.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-28-sk-hynix-hbm4e-8-high-early-mass-production.md",
+      "title": "SK하이닉스, 7세대 HBM4E 8단 조기 양산 — '내년' 계획을 앞당겼다, 전력 효율 20%↑·핀당 16Gbps, 삼성 추격에 맞불",
+      "category": "나노·소재",
+      "date": "2026-12-28",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218902",
+      "description": "SK하이닉스가 7세대 HBM인 HBM4E 8단(32GB) 개발을 마치고 조기 양산에 들어갔다. 지난 7월엔 내년 본격 양산을 계획했지만 AI 가속기 수요 변화에 맞춰 앞당겼다. 삼성전자는 내년 상반기 HBM4E 양산을 시작한다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218902_223702_2152.png",
+      "imageFallback": "images/cards/2026-12-28-sk-hynix-hbm4e-8-high-early-mass-production.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-28-openai-birch-swinnerton-dyer-stronger-proof.md",
+      "title": "오픈AI 'AI가 밀레니엄 문제 버치-스위너턴다이어 추측의 강한 형태까지 증명' — 약한 형태 발표 엿새 만, 새 수학 이론 2개도 만들었다",
+      "category": "AI",
+      "date": "2026-12-28",
+      "source": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "description": "오픈AI가 자사 AI가 7대 밀레니엄 문제 중 하나인 버치-스위너턴다이어 추측의 '강한 형태'를 증명했다며 결과를 깃허브에 공개했다. 12월 19일 약한 형태 증명을 내놓은 지 엿새 만이며, 두 증명 모두 아직 독립 검증이 필요하다.",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions-1200x670.png",
+      "imageFallback": "images/cards/2026-12-28-openai-birch-swinnerton-dyer-stronger-proof.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-27-samsung-skhynix-memory-lta-seven-years.md",
       "title": "메모리 장기계약, 5년에서 7년으로 — 삼성·SK하이닉스에 빅테크가 2033년 물량까지 예약, 일부는 '10년 계약' 요구",
       "category": "나노·소재",

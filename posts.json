@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2026-12-31-shinhan-cuts-samsung-skhynix-targets.md",
+      "title": "신한투자증권, 삼성전자·SK하이닉스 목표가 29%·37% 내렸다 — '중국 클라우드 재고 조정·소비자 메모리 수요 둔화', 하이닉스 300만원→190만원",
+      "category": "나노·소재",
+      "date": "2026-12-31",
+      "source": "디지털데일리",
+      "sourceUrl": "https://www.ddaily.co.kr/page/view/2026123010533957806",
+      "description": "신한투자증권이 중국 클라우드 업체의 재고 조정과 소비자 제품 수요 약세를 이유로 삼성전자 목표주가를 45만원에서 32만원으로, SK하이닉스를 300만원에서 190만원으로 낮췄다. 투자의견은 둘 다 '매수'를 유지했다.",
+      "image": "https://www.ddaily.co.kr/photos/2026/12/30/2026123010513101391_l.jpg",
+      "imageFallback": "images/cards/2026-12-31-shinhan-cuts-samsung-skhynix-targets.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-31-pentagon-removes-cxmt-1260h-list.md",
+      "title": "미 국방부, 중국 D램 업체 CXMT를 '중국군 연계 기업' 목록에서 뺐다 — 수출통제법 발효 며칠 앞둔 깜짝 결정, 8월 허사이 판결이 발목",
+      "category": "경제·주식",
+      "date": "2026-12-31",
+      "source": "Taipei Times (Bloomberg)",
+      "sourceUrl": "https://www.taipeitimes.com/News/biz/archives/2026/12/30/2003870300",
+      "description": "미 국방부가 삼성전자·SK하이닉스·마이크론과 경쟁하는 중국 D램 업체 CXMT를 '1260H 목록'에서 제외했다. 국방부가 중국 기업 허사이에게 이의 제기 기회를 주지 않아 권리를 침해했다는 8월 법원 판결이 배경으로 꼽혔다.",
+      "image": "https://img.taipeitimes.com/images/2026/12/30/p09-261230-new325.jpg",
+      "imageFallback": "images/cards/2026-12-31-pentagon-removes-cxmt-1260h-list.svg",
+      "imageType": "kept"
+    },
+    {
+      "filename": "2026-12-31-mit-climate-highs-lows-2026.md",
+      "title": "2026년 기후, 좋은 소식과 나쁜 소식 — MIT 테크리뷰 '세계 배출량 0.4% 줄 전망, 그런데 구글 18%·MS 25%·메타 45% 늘었다'",
+      "category": "에너지",
+      "date": "2026-12-31",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "description": "MIT 테크놀로지 리뷰 기후 담당 기자 두 명이 2026년 에너지·기후 기술의 명암을 정리했다. 재생에너지는 기록을 세웠고 세계 온실가스 배출은 0.4% 줄 전망이지만, 데이터센터 붐 속에 빅테크 배출량은 크게 늘었고 기업들의 기후 약속은 뒷걸음쳤다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-97399039.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2026-12-31-mit-climate-highs-lows-2026.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2026-12-31-europe-firms-cut-us-ai-dependence-mistral.md",
+      "title": "유럽 기업들, 미국산 AI 의존을 줄인다 — 6월 '페이블 5' 접근 차단을 겪은 뒤 미스트랄·오픈 웨이트 모델로 분산, '언제든 끊길 수 있다'",
+      "category": "AI",
+      "date": "2026-12-31",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=218994",
+      "description": "비즈니스 인사이더가 소개한 유럽 기업 6곳의 사례를 AI타임스가 전했다. 6월 미국 정부의 접근 제한으로 앤트로픽 모델이 한때 막힌 뒤, 유럽 기업들은 업무를 프랑스 미스트랄과 중국산 오픈 웨이트 모델 등으로 나누고 있다.",
+      "image": "https://cdn.aitimes.com/news/photo/202612/218994_223812_5922.jpg",
+      "imageFallback": "images/cards/2026-12-31-europe-firms-cut-us-ai-dependence-mistral.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-30-nvidia-grip-loosens-google-tpu.md",
       "title": "엔비디아의 '갑' 지위가 흔들린다 — 로이터, 구글 내년 TSMC 생산량이 엔비디아와 비슷할 전망… 메타는 구글 TPU 2027년 물량 대부분 임차",
       "category": "경제·주식",

@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2027-01-01-us-chips-tax-credit-expires-new-year-rules.md",
+      "title": "새해 첫날, 미국 반도체 투자 세액공제 착공 기한이 지났다 — 연장 법안은 아직, 한국은 '국내생산세액공제' 시작·일본은 AI·반도체에 약 2조엔",
+      "category": "경제·주식",
+      "date": "2027-01-01",
+      "source": "아이뉴스24",
+      "sourceUrl": "https://m.inews24.com/view/9994012",
+      "description": "미국 반도체법의 첨단 제조 투자 세액공제(최대 35%)는 2026년 12월 31일까지 착공한 사업만 받을 수 있고, 기한 연장 법안은 아직 통과되지 않았다. 한국은 올해부터 국내생산세액공제를, 일본은 2027회계연도 예산안에 AI·반도체 지원 약 2조엔을 넣었다.",
+      "image": "https://static.inews24.com/v1/04cb0a7192b55a.jpg",
+      "imageFallback": "images/cards/2027-01-01-us-chips-tax-credit-expires-new-year-rules.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2027-01-01-taiwan-minister-us-export-curbs-neutral.md",
+      "title": "대만 경제부 장관 '미 반도체 수출통제법, 대만엔 중립적' — 주문은 탄탄, 대신 사전 허가·고객 확인으로 비용은 늘어난다",
+      "category": "나노·소재",
+      "date": "2027-01-01",
+      "source": "Taipei Times",
+      "sourceUrl": "https://www.taipeitimes.com/News/biz/archives/2026/12/30/2003870299",
+      "description": "궁밍신 대만 경제부 장관이 곧 발효되는 미국 '2026 반도체 수출 현대화법'이 대만 반도체 산업에 '중립적' 영향을 줄 것이라고 말했다. 수출 전 미국 허가와 더 엄격한 고객 확인이 필요해 준법 비용은 늘어난다.",
+      "image": "https://img.taipeitimes.com/images/2026/12/30/P09-261230-009.jpg",
+      "imageFallback": "images/cards/2027-01-01-taiwan-minister-us-export-curbs-neutral.svg",
+      "imageType": "kept"
+    },
+    {
+      "filename": "2027-01-01-spacex-grok-5-beta.md",
+      "title": "스페이스X '그록 5' 베타 공개 — 지능 지수 60으로 구글 제미나이 4 네온과 비슷, 매개변수는 줄이고 작업 비용은 최대 89% 낮췄다",
+      "category": "AI",
+      "date": "2027-01-01",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=219081",
+      "description": "스페이스X가 31일(현지시간) 코딩·엔지니어링·지식 업무에 특화한 '그록 5' 베타를 공개했다. 아티피셜 애널리시스 종합 지능 지수 60점으로 이전 모델보다 최대 26점 올랐고, 작업당 비용은 52~89% 줄었다.",
+      "image": "https://cdn.aitimes.com/news/photo/202701/219081_223921_4359.jpeg",
+      "imageFallback": "images/cards/2027-01-01-spacex-grok-5-beta.svg",
+      "imageType": "kept"
+    },
+    {
+      "filename": "2027-01-01-neural-implant-trainer-braingate.md",
+      "title": "뇌 신호를 말로 바꾸는 알고리즘을 '가르치는' 직업 — MIT 테크리뷰 '미래의 직업: 신경 임플란트 트레이너', 84번의 훈련 세션",
+      "category": "AI",
+      "date": "2027-01-01",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "description": "UC 데이비스 박사후연구원 니컬러스 카드는 ALS로 말하기 어려워진 케이시 해럴의 뇌 신호를 말로 옮기는 알고리즘을 84번의 세션에 걸쳐 훈련시켰다. MIT 테크리뷰는 이 일을 '미래의 직업'으로 소개하면서, 동시에 곧 사라질 수도 있는 직업이라고 짚었다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/JOVANAMugosa-jf27.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2027-01-01-neural-implant-trainer-braingate.svg",
+      "imageType": "source"
+    },
+    {
       "filename": "2026-12-31-shinhan-cuts-samsung-skhynix-targets.md",
       "title": "신한투자증권, 삼성전자·SK하이닉스 목표가 29%·37% 내렸다 — '중국 클라우드 재고 조정·소비자 메모리 수요 둔화', 하이닉스 300만원→190만원",
       "category": "나노·소재",

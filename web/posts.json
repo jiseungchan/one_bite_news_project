@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "filename": "2027-01-02-mit-whats-next-in-space-2027.md",
+      "title": "2027년 우주는 '증명의 해' — MIT 테크리뷰 '첫 민간 우주정거장, 아르테미스 3호 도킹 연습, 지구를 비추는 우주 거울'",
+      "category": "물리·우주",
+      "date": "2027-01-02",
+      "source": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "description": "MIT 테크리뷰는 2027년을 우주 개발의 '개념 증명' 해로 본다. 아르테미스 3호는 지구 궤도에서 달 착륙선과 도킹을 연습하고, 바스트의 민간 우주정거장 헤이븐-1과 리플렉트 오비탈의 테니스장 크기 우주 거울이 발사를 앞뒀다.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Artemis_III_SLS_Core_Stage_Integration_KSC-20261026-PH-FMX01_0024.jpg?resize=1200,600",
+      "imageFallback": "images/cards/2027-01-02-mit-whats-next-in-space-2027.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2027-01-02-ai-10x-2027-forecasts.md",
+      "title": "2027년 AI 전망의 질문이 바뀌었다 — '무엇을 할 수 있나'에서 '얼마나 빨리 바꾸나'로, 엘라드 길 'AI 10X'·잭 클라크 '자기개선, 가능과 허용은 별개'",
+      "category": "AI",
+      "date": "2027-01-02",
+      "source": "AI타임스",
+      "sourceUrl": "https://www.aitimes.com/news/articleView.html?idxno=219080",
+      "description": "AI타임스는 2027년 AI 전망의 초점이 기술의 능력에서 변화의 속도로 옮겨 갔다고 정리했다. 투자자 엘라드 길의 'AI 10X', 앤트로픽 잭 클라크의 재귀적 자기개선 발언, 포레스터·맥킨지·PwC의 기업 전망을 묶었다.",
+      "image": "https://cdn.aitimes.com/news/photo/202701/219080_223919_4456.png",
+      "imageFallback": "images/cards/2027-01-02-ai-10x-2027-forecasts.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2027-01-02-korea-exports-2026-record-chips.md",
+      "title": "작년 수출 1조1931억달러, 절반 가까이가 반도체 — 반도체 208% 늘어 5342억달러, 12월엔 단일 품목 첫 '월 700억달러'",
+      "category": "경제·주식",
+      "date": "2027-01-02",
+      "source": "뉴시스",
+      "sourceUrl": "https://www.newsis.com/view/NISX20270101_0003932140",
+      "description": "산업통상부에 따르면 2026년 한국 수출은 1조1931억달러로 처음 1조달러를 넘었다. 반도체 수출은 208% 늘어난 5342억달러로 전체의 44.8%였고, 무역흑자는 4048억달러로 역대 최대다. 세계 수출 순위는 사상 처음 4위가 될 전망이다.",
+      "image": "https://img1.newsis.com/2026/12/01/NISI20261201_0021551342_web.jpg",
+      "imageFallback": "images/cards/2027-01-02-korea-exports-2026-record-chips.svg",
+      "imageType": "source"
+    },
+    {
+      "filename": "2027-01-02-china-staged-retaliation-chip-law.md",
+      "title": "중국, 미 반도체 통제법에 '단계적 보복' 채비 — 블룸버그 '미국 집행 강도 보고 대응', 희토류 다음 카드로 의약품 원료·변압기 거론",
+      "category": "경제·주식",
+      "date": "2027-01-02",
+      "source": "서울신문",
+      "sourceUrl": "https://www.seoul.co.kr/news/international/2027/01/01/20270101012008",
+      "description": "미국 수출통제 현대화법 발효를 맞아 중국이 희토류부터 시작해 단계적으로 보복할 것이라는 블룸버그 분석이 나왔다. 중국 상무부 산하 연구원은 '희토류 외에 다양한 수단이 있다'고 했고, SCMP는 의약품 원료·데이터센터 변압기를 더 강한 카드로 꼽았다.",
+      "image": "images/cards/2027-01-02-china-staged-retaliation-chip-law.svg",
+      "imageFallback": "images/cards/2027-01-02-china-staged-retaliation-chip-law.svg",
+      "imageType": "card"
+    },
+    {
       "filename": "2027-01-01-us-chips-tax-credit-expires-new-year-rules.md",
       "title": "새해 첫날, 미국 반도체 투자 세액공제 착공 기한이 지났다 — 연장 법안은 아직, 한국은 '국내생산세액공제' 시작·일본은 AI·반도체에 약 2조엔",
       "category": "경제·주식",
